@@ -1,0 +1,76 @@
+# Headers
+messages      = رسائل
+editMode      = تعديل الرسائل
+others        = {[ plural(n) ]}
+others[zero]  = {{name}} and no others
+others[one]   = {{name}} and {{n}} other
+others[two]   = {{name}} and {{n}} others
+others[few]   = {{name}} and {{n}} others
+others[many]  = {{name}} and {{n}} others
+others[other] = {{name}} and {{n}} others
+
+
+
+# Edit Mode
+edit              = Edit
+back              = رجوع
+cancel            = ألغِ
+undo              = إلغاء
+done              = تم
+delete            = حذف
+deleting-messages = جارِ الحذف...
+select-all        = إختر الكل
+deselect-all      = إلغاء إختيار الكل
+selected          = {[ plural(n) ]}
+selected[zero]    = لا يوجد اختيار
+selected[one]     = {{n}} مُختارة
+selected[two]     = {{n}} مُختارة
+selected[few]     = {{n}} مُختارة
+selected[many]    = {{n}} مُختارة
+selected[other]   = {{n}} مُختارة
+
+# New Message
+send                       = إرسال
+new                        = جديد
+message                    = رسالة
+composeMessage.placeholder = رسالة
+messages-max-length-text   = لقد وصلت الى اقصى عدد احرف في رساله قصيرة.
+messages-exceeded-length-text = لقد وصلت الى الحد الاقصى في الرسالة. قُم بحذف الاحرف الخاصة او قُم باختصار رسالتك لإرسالها.
+newMessage                 = رسالة جديدة
+messages-max-length-notice = You've reached the maximum length for an SMS.
+
+# Search functionality
+search          = بحث
+unknown-contact = غير معروف
+carrier-unknown = موفر خدمة غير معروف
+no-results      = No results returned
+
+# Modal Dialogs
+discard-sms         				= هل انت متأكد من أنك تريد حذف الرسالة؟
+resend-confirmation         = لم يتم إرسال الرسالة. حاول مرة أخرى؟
+deleteMessages-confirmation = حذف الرسائل المختارة؟
+deleteThreads-confirmation2 = حذف الرسالة المختارة؟
+noMessages-title            = لا توجد رسائل
+noMessages-text             = بدء التواصل الآن
+sendGeneralErrorTitle       = الخدمة غير متوفر حاليا
+sendGeneralErrorBody        = سيتم إرسال الرسائل تلقائيا بمجرد استعادة الخدمة.
+sendGeneralErrorBtnOk       = موافق
+sendAirplaneModeTitle      	= وضع الطيران مُفعّل
+sendAirplaneModeBody        = لإرسال رسالة، أوقف وضع الطيران أولا.
+sendAirplaneModeBtnOk       = موافق
+
+# Labels for contact fields
+mobile    = الجوّال
+home      = المنزل
+work      = العمل
+personal  = الشخصي
+faxHome   = فاكس المنزل
+faxOffice = فاكس المكتب
+faxOther  = فاكس آخر
+another   = آخر
+
+# Date and time
+today         = اليوم
+yesterday     = الأمس
+incorrectDate = (تاريخ غير صحيح)
+
