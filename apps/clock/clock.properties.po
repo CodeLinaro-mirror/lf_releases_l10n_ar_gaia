@@ -1,0 +1,501 @@
+#. extracted from ./apps/clock/clock.properties
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2014-05-21 07:58+0100\n"
+"PO-Revision-Date: 2014-05-09 13:51+0000\n"
+"Last-Translator: Rami <rami@vrami.net>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n>=3 && "
+"n<=10 ? 3 : n>=11 && n<=99 ? 4 : 5;\n"
+"X-Generator: Translate Toolkit 1.12.0-alpha1\n"
+"X-Accelerator-Marker: &\n"
+"X-Merge-On: location\n"
+"X-POOTLE-MTIME: 1399643485.000000\n"
+
+#: reset
+msgid "Reset"
+msgstr "إعادة ضبط"
+
+#: start
+msgid "Start"
+msgstr "بدء"
+
+#: stop
+msgid "Stop"
+msgstr "إيقاف"
+
+#: cancel
+msgid "Cancel"
+msgstr "إلغاء"
+
+#: hour
+msgid "Hour"
+msgstr "ساعة"
+
+#: hours
+msgid "Hours"
+msgstr "ساعات"
+
+#: minute
+msgid "Minute"
+msgstr "دقيقة"
+
+#: minutes
+msgid "Minutes"
+msgstr "دقائق"
+
+#: alarm
+msgid "Alarm"
+msgstr "المنبه"
+
+#: timer
+msgid "Timer"
+msgstr "مُؤقِّت"
+
+#: stopwatch
+msgid "Stopwatch"
+msgstr "ساعة التوقيف"
+
+#: alarmName.placeholder
+msgid "Alarm name"
+msgstr "إسم المنبه"
+
+#: newAlarm
+msgctxt "newAlarm"
+msgid "New alarm"
+msgstr "إضافة منبه جديد"
+
+#: editAlarm
+msgid "Edit alarm"
+msgstr "تعديل منبه"
+
+#: pause
+msgid "Pause"
+msgstr "إيقاف مؤقت"
+
+#: resume
+msgid "Resume"
+msgstr "استمرار"
+
+#: lap
+msgid "Lap"
+msgstr "دورة"
+
+#: lap-number
+msgid "Lap {{n}}"
+msgstr "دورة {{n}}"
+
+#: delete
+msgid "Delete"
+msgstr "حذف"
+
+#: time
+msgid "Time"
+msgstr "الوقت"
+
+#: snooze-label
+msgctxt "snooze-label"
+msgid "Snooze"
+msgstr "غفوة"
+
+#: snooze-button
+msgctxt "snooze-button"
+msgid "Snooze"
+msgstr "غفوة"
+
+#: repeat
+msgid "Repeat"
+msgstr "تكرار"
+
+#: vibrate
+msgid "Vibrate"
+msgstr "إهتزاز"
+
+#: close
+msgctxt "close"
+msgid "Close"
+msgstr "اغلق"
+
+#: save
+msgid "Save"
+msgstr "حِفظ"
+
+#: done
+msgid "Done"
+msgstr "تم"
+
+#: closeButton.ariaLabel
+msgctxt "closeButton.ariaLabel"
+msgid "Close"
+msgstr "اغلق"
+
+#: newAlarmButton.ariaLabel
+msgctxt "newAlarmButton.ariaLabel"
+msgid "New alarm"
+msgstr "منبّه جديد"
+
+#. # The label for a slider that allows the user to change
+#. # the System Alarm Volume for all clock alarms.
+#: alarm-volume-label
+msgid "System Alarm Volume"
+msgstr "صوت منبه النظام"
+
+#: sound
+msgid "Sound"
+msgstr "الصوت"
+
+#: noSound
+msgid "No Sound"
+msgstr "بلا صوت"
+
+#: everyday
+msgid "Every day"
+msgstr "كل يوم"
+
+#: weekdays
+msgid "Weekdays"
+msgstr "أيام الأسبوع"
+
+#: weekends
+msgid "Weekends"
+msgstr "عطلة نهاية الأسبوع"
+
+#: never
+msgid "Never"
+msgstr "أبداً"
+
+#: vibrateOn
+msgid "On"
+msgstr "فعَال"
+
+#: vibrateOff
+msgid "Off"
+msgstr "معطّل"
+
+#: plusMinute
+msgid "+1 Min"
+msgstr "+1 دقيقة"
+
+#. # see http://www.cplusplus.com/reference/clibrary/ctime/strftime/
+#: dateFormat
+msgid "%A, %B %e"
+msgstr "%A, %B %e"
+
+#: countdown-lessThanAnHour
+msgid "The alarm is set for <strong>{{minutes}}</strong> from now."
+msgstr "تم ضبط المنبه خلال <strong>{{minutes}}</strong> من الآن ."
+
+#: countdown-moreThanAnHour
+msgid "The alarm is set for {{hours}} {{minutes}} from now."
+msgstr "تم ضبط المنبه خلال {{hours}} {{minutes}} من الآن ."
+
+#: countdown-moreThanADay
+msgid "The alarm is set for {{days}} {{hours}} from now."
+msgstr "تم ضبط المنبه خلال {{hours}} {{days}} من الآن ."
+
+#: nMinutes
+msgctxt "nMinutes"
+msgid "{[ plural(n) ]}"
+msgstr "{[ plural(n) ]}"
+
+#: nMinutes[zero]
+msgid "less than a minute"
+msgstr "أقل من دقيقة"
+
+#: nMinutes[one]
+msgctxt "nMinutes[one]"
+msgid "one minute"
+msgstr "دقيقة واحدة"
+
+#: nMinutes[two]
+msgctxt "nMinutes[two]"
+msgid "{{n}} minutes"
+msgstr "{{n}} دقيقتين."
+
+#: nMinutes[few]
+msgctxt "nMinutes[few]"
+msgid "{{n}} minutes"
+msgstr "{{n}} دقائق ."
+
+#: nMinutes[many]
+msgctxt "nMinutes[many]"
+msgid "{{n}} minutes"
+msgstr "{{n}} دقائق ."
+
+#: nMinutes[other]
+msgctxt "nMinutes[other]"
+msgid "{{n}} minutes"
+msgstr "{{n}} دقائق ."
+
+#: nHours
+msgctxt "nHours"
+msgid "{[ plural(n) ]}"
+msgstr "{[ plural(n) ]}"
+
+#: nHours[zero]
+msgctxt "nHours[zero]"
+msgid ""
+msgstr "اقل من ساعة"
+
+#: nHours[one]
+msgid "<strong>{{n}} hour</strong>"
+msgstr "<strong>{{n}} ساعة</strong>"
+
+#: nHours[two]
+msgctxt "nHours[two]"
+msgid "<strong>{{n}} hours</strong>"
+msgstr "<strong>{{n}} ساعتين</strong>"
+
+#: nHours[few]
+msgctxt "nHours[few]"
+msgid "<strong>{{n}} hours</strong>"
+msgstr "<strong>{{n}} ساعات</strong>"
+
+#: nHours[many]
+msgctxt "nHours[many]"
+msgid "<strong>{{n}} hours</strong>"
+msgstr "<strong>{{n}} ساعات</strong>"
+
+#: nHours[other]
+msgctxt "nHours[other]"
+msgid "<strong>{{n}} hours</strong>"
+msgstr "<strong>{{n}} ساعات</strong>"
+
+#: nAndRemainHours
+msgctxt "nAndRemainHours"
+msgid "{[ plural(n) ]}"
+msgstr "{[ plural(n) ]}"
+
+#: nAndRemainHours[zero]
+msgctxt "nAndRemainHours[zero]"
+msgid ""
+msgstr "ساعة مُتبقية"
+
+#: nAndRemainHours[one]
+msgid "and <strong>{{n}} hour</strong>"
+msgstr "و <strong>{{n}} ساعة</strong>"
+
+#: nAndRemainHours[two]
+msgctxt "nAndRemainHours[two]"
+msgid "and <strong>{{n}} hours</strong>"
+msgstr "و <strong>{{n}} ساعات</strong>"
+
+#: nAndRemainHours[few]
+msgctxt "nAndRemainHours[few]"
+msgid "and <strong>{{n}} hours</strong>"
+msgstr "و <strong>{{n}} ساعات</strong>"
+
+#: nAndRemainHours[many]
+msgctxt "nAndRemainHours[many]"
+msgid "and <strong>{{n}} hours</strong>"
+msgstr "و <strong>{{n}} ساعات</strong>"
+
+#: nAndRemainHours[other]
+msgctxt "nAndRemainHours[other]"
+msgid "and <strong>{{n}} hours</strong>"
+msgstr "و <strong>{{n}} ساعات</strong>"
+
+#: nRemainDays
+msgctxt "nRemainDays"
+msgid "{[ plural(n) ]}"
+msgstr "{[ plural(n) ]}"
+
+#: nRemainDays[zero]
+msgctxt "nRemainDays[zero]"
+msgid ""
+msgstr "يوم مُتبقي"
+
+#: nRemainDays[one]
+msgid "<strong>{{n}} day</strong>"
+msgstr "<strong>{{n}} ايام</strong>"
+
+#: nRemainDays[two]
+msgctxt "nRemainDays[two]"
+msgid "<strong>{{n}} days</strong>"
+msgstr "<strong>{{n}} أيام</strong>"
+
+#: nRemainDays[few]
+msgctxt "nRemainDays[few]"
+msgid "<strong>{{n}} days</strong>"
+msgstr "<strong>{{n}} أيام</strong>"
+
+#: nRemainDays[many]
+msgctxt "nRemainDays[many]"
+msgid "<strong>{{n}} days</strong>"
+msgstr "<strong>{{n}} يوم</strong>"
+
+#: nRemainDays[other]
+msgctxt "nRemainDays[other]"
+msgid "<strong>{{n}} days</strong>"
+msgstr "<strong>{{n}} يوم</strong>"
+
+#: nRemainMinutes
+msgctxt "nRemainMinutes"
+msgid "{[ plural(n) ]}"
+msgstr "{[ plural(n) ]}"
+
+#: nRemainMinutes[zero]
+msgctxt "nRemainMinutes[zero]"
+msgid ""
+msgstr "دقيقة مُتبقية"
+
+#: nRemainMinutes[one]
+msgid "and <strong>{{n}} minute</strong>"
+msgstr "و <strong>{{n}} دقيقة</strong>"
+
+#: nRemainMinutes[two]
+msgctxt "nRemainMinutes[two]"
+msgid "and <strong>{{n}} minutes</strong>"
+msgstr "و <strong>{{n}} دقائق</strong>"
+
+#: nRemainMinutes[few]
+msgctxt "nRemainMinutes[few]"
+msgid "and <strong>{{n}} minutes</strong>"
+msgstr "و <strong>{{n}} دقائق</strong>"
+
+#: nRemainMinutes[many]
+msgctxt "nRemainMinutes[many]"
+msgid "and <strong>{{n}} minutes</strong>"
+msgstr "و <strong>{{n}} دقائق</strong>"
+
+#: nRemainMinutes[other]
+msgctxt "nRemainMinutes[other]"
+msgid "and <strong>{{n}} minutes</strong>"
+msgstr "و <strong>{{n}} دقائق</strong>"
+
+#: nSpinnerSeconds
+msgctxt "nSpinnerSeconds"
+msgid "{[ plural(n) ]}"
+msgstr "{[ plural(n) ]}"
+
+#: nSpinnerSeconds[zero]
+msgid "zero seconds"
+msgstr "صفر ثانية"
+
+#: nSpinnerSeconds[one]
+msgid "one second"
+msgstr "ثانية"
+
+#: nSpinnerSeconds[two]
+msgctxt "nSpinnerSeconds[two]"
+msgid "{{n}} seconds"
+msgstr "ثانيتين"
+
+#: nSpinnerSeconds[few]
+msgctxt "nSpinnerSeconds[few]"
+msgid "{{n}} seconds"
+msgstr "{{n}} ثوان"
+
+#: nSpinnerSeconds[many]
+msgctxt "nSpinnerSeconds[many]"
+msgid "{{n}} seconds"
+msgstr "{{n}} ثواني"
+
+#: nSpinnerSeconds[other]
+msgctxt "nSpinnerSeconds[other]"
+msgid "{{n}} seconds"
+msgstr "{{n}}ثواني"
+
+#: nSpinnerMinutes
+msgctxt "nSpinnerMinutes"
+msgid "{[ plural(n) ]}"
+msgstr "{[ plural(n) ]}"
+
+#: nSpinnerMinutes[zero]
+msgid "zero minutes"
+msgstr "صفر دقيقة"
+
+#: nSpinnerMinutes[one]
+msgctxt "nSpinnerMinutes[one]"
+msgid "one minute"
+msgstr "دقيقة واحدة"
+
+#: nSpinnerMinutes[two]
+msgctxt "nSpinnerMinutes[two]"
+msgid "{{n}} minutes"
+msgstr "{{n}} دقيقتين."
+
+#: nSpinnerMinutes[few]
+msgctxt "nSpinnerMinutes[few]"
+msgid "{{n}} minutes"
+msgstr "دقيقتين"
+
+#: nSpinnerMinutes[many]
+msgctxt "nSpinnerMinutes[many]"
+msgid "{{n}} minutes"
+msgstr "{{n}} دقيقة"
+
+#: nSpinnerMinutes[other]
+msgctxt "nSpinnerMinutes[other]"
+msgid "{{n}} minutes"
+msgstr "{{n}} دقيقة"
+
+#: nSpinnerHours
+msgctxt "nSpinnerHours"
+msgid "{[ plural(n) ]}"
+msgstr "{[ plural(n) ]}"
+
+#: nSpinnerHours[zero]
+msgid "zero hours"
+msgstr "صفر ساعة"
+
+#: nSpinnerHours[one]
+msgid "{{n}} hour"
+msgstr "ساعة"
+
+#: nSpinnerHours[two]
+msgctxt "nSpinnerHours[two]"
+msgid "{{n}} hours"
+msgstr "ساعتين"
+
+#: nSpinnerHours[few]
+msgctxt "nSpinnerHours[few]"
+msgid "{{n}} hours"
+msgstr "{{n}} ساعات"
+
+#: nSpinnerHours[many]
+msgctxt "nSpinnerHours[many]"
+msgid "{{n}} hours"
+msgstr "{{n}} ساعة"
+
+#: nSpinnerHours[other]
+msgctxt "nSpinnerHours[other]"
+msgid "{{n}} hours"
+msgstr "{{n}} ساعة"
+
+#~ msgid "Enable"
+#~ msgstr "تفعيل"
+
+#~ msgid "Back"
+#~ msgstr "رجوع"
+
+#~ msgid "Label"
+#~ msgstr "مُلصق"
+
+#~ msgid "Default"
+#~ msgstr "إفتراضي"
+
+#~ msgid "Color"
+#~ msgstr "اللون"
+
+#~ msgctxt "nRemainHours"
+#~ msgid "{[ plural(n) ]}"
+#~ msgstr "{[ plural(n) ]}"
+
+#~ msgctxt "nRemainHours[few]"
+#~ msgid "<strong>{{n}} hours</strong>"
+#~ msgstr "<strong>{{n}} ساعات</strong>"
+
+#~ msgctxt "nRemainHours[many]"
+#~ msgid "<strong>{{n}} hours</strong>"
+#~ msgstr "<strong>{{n}} ساعات</strong>"
+
+#~ msgctxt "nRemainHours[other]"
+#~ msgid "<strong>{{n}} hours</strong>"
+#~ msgstr "<strong>{{n}} ساعات</strong>"

@@ -1,0 +1,243 @@
+#. ##### Ringtone Management ####
+#. extracted from ./apps/ringtones/ringtones.properties
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2014-06-24 11:19+0100\n"
+"PO-Revision-Date: 2014-06-20 09:25+0000\n"
+"Last-Translator: Heba <eng_heba_91@hotmail.com>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n>=3 && "
+"n<=10 ? 3 : n>=11 && n<=99 ? 4 : 5;\n"
+"X-Generator: Translate Toolkit 1.12.0-alpha1\n"
+"X-Accelerator-Marker: &\n"
+"X-Merge-On: location\n"
+"X-POOTLE-MTIME: 1403256324.000000\n"
+
+#: manage-title
+msgid "Manage Ringtones"
+msgstr "إدارة النغمات"
+
+#: actions-share
+msgid "Share ringtone"
+msgstr "مشاركة النغمة"
+
+#: actions-delete
+msgid "Delete ringtone"
+msgstr "حذف نغمة"
+
+#: actions-cancel
+msgctxt "actions-cancel"
+msgid "Cancel"
+msgstr "ألغِ"
+
+#: delete-title
+msgid "Delete Ringtone"
+msgstr "حذف نغمة"
+
+#: delete-desc
+msgid "Are you sure you want to delete \"{{tone}}\"?"
+msgstr "هل أنت متأكد أنك تريد أن تحذف \"{{tone}}\" ؟"
+
+#: delete-desc-default-ringtone
+msgid ""
+"\"{{tone}}\" is the current default ringtone.\n"
+"\n"
+"Are you sure you want to delete it?"
+msgstr ""
+"\"{{tone}}\" هي النغمة الحالية .\n"
+"\n"
+"هل أنت متأكد أنك تريد حذفها؟"
+
+#: delete-desc-default-alerttone
+msgid ""
+"\"{{tone}}\" is the current default alert.\n"
+"\n"
+"Are you sure you want to delete it?"
+msgstr ""
+"\"{{tone}}\" هي نغمة المنبه الحالية.\n"
+"\n"
+"هل أنت متأكد أنك تريد حذفها؟"
+
+#: delete-cancel
+msgctxt "delete-cancel"
+msgid "Cancel"
+msgstr "ألغِ"
+
+#: delete-confirm
+msgid "Delete"
+msgstr "احذف"
+
+#: deleted-tone
+msgid "Ringtone deleted."
+msgstr "تم حذف النغمة."
+
+#: created-tone
+msgid "New ringtone created."
+msgstr "تم إنشاء نغمة جديدة."
+
+#: set-default-tone
+msgid "Ringtone set as default."
+msgstr "تم تعيين النغمة كنغمة افتراضية."
+
+#. ##### Ringtone Picking #####
+#: pick-title
+msgid "Select Sound"
+msgstr "اختر الصوت"
+
+#: pick-done
+msgid "Done"
+msgstr "تمّ"
+
+#. ##### List Section Headers #####
+#: list-title-ringtone
+msgid "Firefox Ringtones"
+msgstr "نغمات الفيرفكس"
+
+#: list-title-alerttone
+msgid "Alerts"
+msgstr "التنبيهات"
+
+#: list-title-custom
+msgid "Custom Ringtones"
+msgstr "نغمات مخصصة"
+
+#. #### Ringtone Sharing (creation) #####
+#: create-title
+msgid "Create Ringtone"
+msgstr "إنشاء نغمة"
+
+#: create-save
+msgid "Save"
+msgstr "احفظ"
+
+#: create-cancel
+msgctxt "create-cancel"
+msgid "Cancel"
+msgstr "ألغِ"
+
+#: play-error-title
+msgid "Corrupted File"
+msgstr "ملف تالف"
+
+#: play-error-desc
+msgid "The file is corrupted. It cannot be used to create a ringtone."
+msgstr "الملف تالف. لا يمكن أن يستخدم لإنشاء نغمة."
+
+#: save-error-title
+msgid "Ringtone Not Created"
+msgstr "لم يتم إنشاء النغمة"
+
+#: save-error-desc
+msgid "There was an issue creating the ringtone. Please try again."
+msgstr "حدث خطأ في إنشاء النغمة. حاول مرة أخرى."
+
+#: default-label
+msgid "Use as default ringtone"
+msgstr "استخدامها كنغمة افتراضية"
+
+#: ok
+msgid "OK"
+msgstr "موافق"
+
+#: ringtone-untitled
+msgid "Untitled"
+msgstr "بدون عنوان"
+
+#~ msgid "Saving ringtone…"
+#~ msgstr "جارِ حفظ النغمة..."
+
+#~ msgid "Select alert tone"
+#~ msgstr "اختر نغمة التنبيه"
+
+#~ msgid "Classic Prism"
+#~ msgstr "Classic Prism"
+
+#~ msgid "Classic Courier"
+#~ msgstr "Classic Courier"
+
+#~ msgid "Classic Touchmatic"
+#~ msgstr "Classic Touchmatic"
+
+#~ msgid "Classic Electric"
+#~ msgstr "Classic Electric"
+
+#~ msgid "Classic Wallphone"
+#~ msgstr "Classic Wallphone"
+
+#~ msgid "Disco Drive"
+#~ msgstr "Disco Drive"
+
+#~ msgid "Vamos Là Elektro"
+#~ msgstr "Vamos Là Elektro"
+
+#~ msgid "Analog Ascent"
+#~ msgstr "Analog Ascent"
+
+#~ msgid "Low Bit Swing"
+#~ msgstr "Low Bit Swing"
+
+#~ msgid "Ringing Gems"
+#~ msgstr "Ringing Gems"
+
+#~ msgid "Rain Echoes"
+#~ msgstr "Rain Echoes"
+
+#~ msgid "Progressive Dapple"
+#~ msgstr "Progressive Dapple"
+
+#~ msgid "Analog Dapple"
+#~ msgstr "Analog Dapple"
+
+#~ msgid "Wind Chimes"
+#~ msgstr "Wind Chimes"
+
+#~ msgid "Bit Bounce"
+#~ msgstr "Bit Bounce"
+
+#~ msgid "None"
+#~ msgstr "لا شيء"
+
+#~ msgid "Minimal Bands"
+#~ msgstr "Minimal Bands"
+
+#~ msgid "Exclamation"
+#~ msgstr "علامة تعجب!"
+
+#~ msgid "Boomer"
+#~ msgstr "Boomer"
+
+#~ msgid "Rewind"
+#~ msgstr "ارجاع للخلف"
+
+#~ msgid "Bop"
+#~ msgstr "Bop"
+
+#~ msgid "Ting"
+#~ msgstr "Ting"
+
+#~ msgid "Bap"
+#~ msgstr "Bap"
+
+#~ msgid "Dididi"
+#~ msgstr "Dididi"
+
+#~ msgid "Spring"
+#~ msgstr "ربيع"
+
+#~ msgid "Bell"
+#~ msgstr "جرس"
+
+#~ msgid "Bell Extended"
+#~ msgstr "جرس ممدد"
+
+#~ msgid "Ring"
+#~ msgstr "خاتم"
+
+#~ msgid "Disco Drive (Soft)"
+#~ msgstr "Disco Drive (Soft)"

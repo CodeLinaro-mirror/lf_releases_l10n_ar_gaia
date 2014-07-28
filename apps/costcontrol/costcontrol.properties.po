@@ -1,0 +1,714 @@
+#. extracted from ./apps/costcontrol/costcontrol.properties
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2014-05-09 16:39+0100\n"
+"PO-Revision-Date: 2014-06-20 09:49+0000\n"
+"Last-Translator: Ahmed <nefzaoui.ahmed@hotmail.com>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n>=3 && "
+"n<=10 ? 3 : n>=11 && n<=99 ? 4 : 5;\n"
+"X-Generator: Translate Toolkit 1.12.0-alpha1\n"
+"X-Accelerator-Marker: &\n"
+"X-Merge-On: location\n"
+"X-POOTLE-MTIME: 1403257799.000000\n"
+
+#. # Usage
+#. # Note: "Usage" is the application name
+#: topup-confirmation-title2
+msgctxt "topup-confirmation-title2"
+msgid "Usage"
+msgstr "الاستخدام"
+
+#: topup-confirmation-message
+msgid "Top-up confirmed"
+msgstr "تم تأكيد شحن الرصيد."
+
+#: topup-incorrectcode-title2
+msgctxt "topup-incorrectcode-title2"
+msgid "Usage"
+msgstr "الاستخدام"
+
+#: topup-incorrectcode-message3
+msgid "Incorrect top-up code entered."
+msgstr "الرمز المدخل خاطئ"
+
+#: updating
+msgid "Updating"
+msgstr "تحديث"
+
+#: updating-ellipsis
+msgid "Updating…"
+msgstr "جار التحديث..."
+
+#: yesterday
+msgid "Yesterday"
+msgstr "الأمس"
+
+#: today
+msgid "Today"
+msgstr "اليوم"
+
+#: never
+msgid "Never"
+msgstr "أبداً"
+
+#: magnitude
+msgid "{{value}} {{unit}}"
+msgstr "{{value}} {{unit}}"
+
+#: currency
+msgid "{{currency}}{{value}}"
+msgstr "{{currency}}{{value}}"
+
+#. # FTE Widget
+#: widget
+msgid "Usage Widget"
+msgstr "اداة المُستخدم"
+
+#: widget-authed-sim-heading
+msgid "New {{provider}} SIM inserted"
+msgstr "تم ادخال SIM جديدة لـ {{provider}}"
+
+#: widget-authed-sim-meta
+msgid "Tap to track your phone and internet usage."
+msgstr "انقر لتتبع استخدامك لهاتفك وللإنترنت."
+
+#: widget-nonauthed-sim-heading
+msgid "New SIM inserted"
+msgstr "تم إدخال SIM جديدة"
+
+#: widget-nonauthed-sim-meta
+msgid "Tap to track your internet usage."
+msgstr "انقر لتتبع استخدامك للإنترنت."
+
+#: widget-airplane-mode-heading
+msgid "Airplane Mode"
+msgstr "وضع الطيران"
+
+#: widget-airplane-mode-meta
+msgid "Please, turn off airplane mode to enable Usage."
+msgstr "لطفا , أغلق وضع الطيران لتفعيل الإستخدام."
+
+#: widget-no-sim2-heading
+msgid "No SIM inserted"
+msgstr "لا توجد بطاقة SIM مُدخلة"
+
+#: widget-no-sim2-meta
+msgid "Insert a SIM to enable Usage."
+msgstr "آدخل شريحة اتصال للتشغيل"
+
+#: widget-sim-locked-heading
+msgid "Locked SIM card"
+msgstr "شريحة SIM مقفلة"
+
+#: widget-sim-locked-meta
+msgid "Unlock your SIM to enable Usage."
+msgstr "قم بإلغاء قفل شريحتك لتشغيل الإستخدام"
+
+#. # FTE Welcome
+#: fte
+msgid "Usage First Time Experience"
+msgstr "تجربة المُستخدم لاول مرة"
+
+#: fte-authed-sim
+msgid "Save money by keeping track of your phone and internet usage."
+msgstr "وفِّر المال عن طريق تتبع استخدامك لهاتفك وللإنترنت."
+
+#: fte-nonauthed-sim
+msgid "Save money by keeping track of your internet usage."
+msgstr "وفِّر المال عن طريق تتبع استخدامك للإنترنت."
+
+#: fte-no-sim
+msgid "Get clear information about how much internet you’re using."
+msgstr "احصل على معلومات واضحة عن مدى استخدامك للإنترنت."
+
+#. # Here Usage is the name of the application
+#: fte-sim-info2
+msgid ""
+"Information shown on Usage comes directly from this device. Check with your "
+"mobile service provider for detailed account information."
+msgstr ""
+"المعلومات التي تظهر على خدمة كم الإستخدام تأتي مباشرة من هذا الجهاز. تحقق مع "
+"موفر خدمة الهاتف المحمول للحصول على معلومات مفصلة حول حسابك."
+
+#. # FTE steps
+#: fte-plantype-title
+msgid "Type of Contract"
+msgstr "نوع العقد"
+
+#: fte-plantype-hint
+msgid "Select the type of contract you have with your mobile service provider."
+msgstr "اختر نوع عقدك مع مُزود خدمة الجوّال"
+
+#: fte-prepaid2-title
+msgid "Low Balance Alert"
+msgstr "تنبيه رصيد منخفض"
+
+#: fte-prepaid2-hint
+msgid "Set an alert to avoid running out of credit."
+msgstr "أعدَ تنبيه لتجنب نفاذ رصيدك."
+
+#: fte-prepaid3-title
+msgid "Data Report and Alert"
+msgstr "تقرير البيانات والتنبيهات"
+
+#: fte-prepaid3-hint
+msgid ""
+"Receive reports about your Internet usage and set an alert to avoid using "
+"too much."
+msgstr ""
+"احصُل على تقارير استخدام الانترنت وأعدَ تنبيهاً لتجنب استخدامها بصورة كبيرة."
+
+#: fte-postpaid2-title
+msgid "Phone and Data Report"
+msgstr "تقرير الاتصال والبيانات"
+
+#: fte-postpaid2-hint
+msgid "Receive reports about your phone and Internet usage."
+msgstr "احصُل على تقارير حول هاتفك وحول استخدام الانترنت."
+
+#: fte-postpaid3-title
+msgctxt "fte-postpaid3-title"
+msgid "Data Alert"
+msgstr "تنبيه البيانات"
+
+#: fte-postpaid3-hint
+msgctxt "fte-postpaid3-hint"
+msgid "Set an alert to avoid using too much data."
+msgstr "أعدَ تنبيهاً لتجنب استخدام البيانات بصورة كبيرة."
+
+#: fte-onlydata2-title
+msgid "Data Report"
+msgstr "تقرير البيانات"
+
+#: fte-onlydata2-hint
+msgid "Receive reports about your internet usage."
+msgstr "احصُل على تقارير استخدام الانترنت."
+
+#: fte-onlydata3-title
+msgctxt "fte-onlydata3-title"
+msgid "Data Alert"
+msgstr "تنبيه البيانات"
+
+#: fte-onlydata3-hint
+msgctxt "fte-onlydata3-hint"
+msgid "Set an alert to avoid using too much data."
+msgstr "أعدَ تنبيهاً لتجنب استخدام البيانات بصورة كبيرة."
+
+#. # In the HTML
+#: phone-activity
+msgid "Phone Activity"
+msgstr "نشاطات الجوّال"
+
+#: balance
+msgid "Balance"
+msgstr "رصيد الحساب"
+
+#: on-roaming-message2
+msgid ""
+"Roaming: no automatic balance update. You might be charged for updating "
+"manually."
+msgstr ""
+"التجوال : لا يوجد تحديث تلقائي للرصيد . يمكن أن يتم خصم رصيد منك في حالة "
+"التحديث اليدوي."
+
+#: balance-error-message2
+msgid "Balance didn’t update correctly. Try updating manually."
+msgstr "لم يتم تحديث الرصيد بشكل صحيح. حاول بالتحديث اليدوي."
+
+#: airplane-mode-error-message2
+msgid "Turn off airplane mode to update your balance or top up."
+msgstr "ألغِ وضع الطيران لتُحدِّث رصيدك او لإضافة رصيد."
+
+#: disable-airplane-mode
+msgid "Do you want to disable Airplane mode to update or top up?"
+msgstr "هل تريد إيقاف وضع الطيران للتحديث أو اضافة رصيد جديد؟"
+
+#: no-coverage-error-message2
+msgid "You need phone coverage to update your balance or top up."
+msgstr "تحتاج للتغطية لتحديث رصيدك او لتعبئته."
+
+#: top-up
+msgid "Top Up"
+msgstr "شحن الرصيد"
+
+#: enter-top-up-code
+msgid "Enter the top-up code"
+msgstr "أدخل كود شحن الرصيد"
+
+#: top-up-code-explanation2
+msgid "Find it on the scratch card or directly in your receipt."
+msgstr "ابحث عنها في بطاقة الشحن او الفاتورة"
+
+#: wait-for-confirmation
+msgid "You will receive a confirmation message"
+msgstr "سوف تتلقى رسالة تأكيد"
+
+#: incorrect-code2
+msgid "Make sure the code is correct and try again."
+msgstr "تأكد من صحة الرمز وحاول مرة أخرى"
+
+#: topup-error2
+msgid "There was a problem sending the code. Please, try again."
+msgstr "حدث خطأ أثناء إرسال الرمز. رجاءا حاول مرة أخرى."
+
+#: application-error-title
+msgctxt "application-error-title"
+msgid "Service unavailable"
+msgstr "الخدمة غير متوفرة"
+
+#: application-error-message
+msgid "Contact your company representative"
+msgstr "الاتصال بممثل الشركة."
+
+#: service-unavailable-title
+msgctxt "service-unavailable-title"
+msgid "Service unavailable"
+msgstr "الخدمة غير متوفرة"
+
+#: service-unavailable-message
+msgid "Neither update nor top-up is possible at the moment. Please try later."
+msgstr "التحديث وشحن الرصيد غير ممكنان حاليا. رجاء حاول لاحقا."
+
+#: data-usage
+msgid "Data usage"
+msgstr "استخدام البيانات"
+
+#: update-button
+msgid "Update"
+msgstr "تحديث"
+
+#: topup-button2
+msgid "Use top-up code"
+msgstr "إستخدم رمز الشحن"
+
+#: topup-ussd-button2
+msgid "Open top-up menu"
+msgstr "فتح قائمة الشحن"
+
+#: ok
+msgid "OK"
+msgstr "موافق "
+
+#: top-up-in-progress2
+msgid "Your top-up is being processed."
+msgstr "جارِ معالجة شحن الرصيد"
+
+#: top-up-timed-out2
+msgid ""
+"Update your balance to confirm. If balance is unchanged, try topping up "
+"again."
+msgstr "حدث رصيدك للتاكيد. اذا لم يتحدث رصيدك حاول التعبئة مرة اخرى."
+
+#: on-topup-not-confirmed-title
+msgid "Top-up not confirmed"
+msgstr "لم يتم تأكيد شحن الرصيد."
+
+#: on-topup-not-confirmed-message
+msgid "Try updating your balance or retry top-up."
+msgstr "حاول تحديث رصيدك أو أعد شحنه مجددا."
+
+#: send
+msgid "send"
+msgstr "إرسال"
+
+#: plantype-setup-title
+msgid "My phone and Internet plan is"
+msgstr "خطة هاتفي واتصالي بالإنترنت هي"
+
+#: prepaid
+msgid "Prepaid"
+msgstr "مدفوع مسبقا"
+
+#: postpaid
+msgid "Postpaid"
+msgstr "الدفع مؤجلا"
+
+#: phoneactivity
+msgid "Phone activity"
+msgstr "نشاطات الجوّال"
+
+#: short-date-format
+msgid "%b, %d"
+msgstr "%b, %d"
+
+#: sms-sent
+msgid "SMS sent"
+msgstr "رسالة مُرسلة"
+
+#: call-made
+msgid "Calls made"
+msgstr "تم الإتصال"
+
+#: settings
+msgid "Settings"
+msgstr "الإعدادات"
+
+#: low-balance-alert
+msgid "Low balance alert"
+msgstr "تنبيه رصيد منخفض"
+
+#: low-balance-explanation2
+msgid "When balance is below"
+msgstr "عندما يكون رصيدك أقل من"
+
+#: phone-and-internet-data-report
+msgid "Phone and Internet data report"
+msgstr "تقرير بيانات الجوّال والإنترنت"
+
+#: starting-on
+msgid "Starting on"
+msgstr "ابتداء من"
+
+#: cancel
+msgid "Cancel"
+msgstr "إلغاء"
+
+#: monthly
+msgid "Monthly"
+msgstr "شهريا"
+
+#: weekly
+msgid "Weekly"
+msgstr "أسبوعيا"
+
+#: monday
+msgid "Monday"
+msgstr "الإثنين"
+
+#: tuesday
+msgid "Tuesday"
+msgstr "الثلاثاء"
+
+#: wednesday
+msgid "Wednesday"
+msgstr "الأربعاء"
+
+#: thursday
+msgid "Thursday"
+msgstr "الخميس"
+
+#: friday
+msgid "Friday"
+msgstr "الجمعة"
+
+#: saturday
+msgid "Saturday"
+msgstr "السبت"
+
+#: sunday
+msgid "Sunday"
+msgstr "الأحد"
+
+#: billing-cycle-ends
+msgid "Billing cycle ends"
+msgstr "دورة الفوترة تنتهي"
+
+#: tracking-will-reset
+msgid "Tracking will reset on this date"
+msgstr "سيتم استرداد التتبع إلى تاريخ"
+
+#: yes
+msgid "Yes"
+msgstr "نعم"
+
+#: done
+msgid "Done"
+msgstr "تم"
+
+#: confirmation
+msgid "Confirmation"
+msgstr "تأكيد"
+
+#: reset-confirmation-warning
+msgid "All current data will be deleted. Are you sure you want to reset?"
+msgstr "سيتم حذف كل البيانات الحالية، هل أنت متأكد من الاسترداد؟"
+
+#: reset
+msgid "Reset"
+msgstr "إعادة ضبط"
+
+#: reset-wifi
+msgid "Reset Wi-Fi usage"
+msgstr "تصفير عداد الواي-فاي"
+
+#: reset-mobile
+msgid "Reset mobile usage"
+msgstr "تصفير عداد حزمة البيانات"
+
+#: reset-all-data-usage
+msgid "Reset mobile & Wi-Fi data"
+msgstr "إعادة تعيين البيانات المتنقلة وخدمة الواي فاي"
+
+#: not-set
+msgid "Not set"
+msgstr "غير محددة"
+
+#: used
+msgid "Used"
+msgstr "مُستعمل"
+
+#: limit-passed
+msgid "Limit passed"
+msgstr "تم تجاوز الحدّ"
+
+#: limit
+msgid "Limit"
+msgstr "الحد"
+
+#: data-limit-header
+msgid "Data usage limit"
+msgstr "حد إستخدام البيانات"
+
+#: data-limit-alert
+msgid "Data use alert"
+msgstr "تنبيه إستخدام المعلومات"
+
+#: data-limit-value2
+msgid "When use is above"
+msgstr "عندما يكون الأستخدام أكثر من"
+
+#: data-limit-dialog-title2
+msgid "Enter a mobile data limit alert"
+msgstr "أدخل تنبيه حد البيانات"
+
+#: data-limit-dialog-explanation2
+msgid ""
+"Connection speeds reduce after the limit is reached. Check with your data "
+"provider to set an appropriate alert level."
+msgstr ""
+"سيتم تخفيض سرعة الاتصال عند وصول الحد. تحقق من موزد بياناتك لوضع الحد "
+"المناسب للتنبيه."
+
+#. # LOCALIZATION NOTE (wifi-usage, mobile-usage): these strings are displayed in
+#. # the main window
+#: wifi-usage
+msgctxt "wifi-usage"
+msgid "Wi-Fi usage"
+msgstr "استخدام الواي فاي"
+
+#: mobile-usage
+msgctxt "mobile-usage"
+msgid "Mobile usage"
+msgstr "استخدام الجوّال"
+
+#. # LOCALIZATION NOTE (wifi-usage-settings, mobile-usage-settings): these strings
+#. # are displayed in the Settings section
+#: wifi-usage-settings
+msgctxt "wifi-usage-settings"
+msgid "Wi-Fi usage"
+msgstr "استخدام الواي فاي"
+
+#: mobile-usage-settings
+msgctxt "mobile-usage-settings"
+msgid "Mobile usage"
+msgstr "استخدام الجوّال"
+
+#: im-prepaid
+msgid "I’m Pre-paid"
+msgstr "مدفوع مسبقا"
+
+#: im-postpaid
+msgid "I’m Post-paid"
+msgstr "الدفع مؤجلا"
+
+#: reset-data-usage
+msgid "Reset data usage"
+msgstr "إعادة تعيين حزمة البيانات"
+
+#: reset-report
+msgid "Reset report"
+msgstr "استرداد التقرير"
+
+#: next
+msgid "Next"
+msgstr "التالي"
+
+#: back
+msgid "Back"
+msgstr "العودة"
+
+#: lets-go
+msgid "Let’s go!"
+msgstr "هيا بنا!"
+
+#: alert
+msgid "Alert"
+msgstr "تنبيه"
+
+#: alert-limit
+msgid "Alert Limit"
+msgstr "حد التنبيه"
+
+#: fte-welcome-title
+msgid "Welcome"
+msgstr "مرحبا"
+
+#: data-limit-notification-title2
+msgid "{{limit}} of data used"
+msgstr "{{limit}} من البيانات المستخدمة"
+
+#: data-limit-notification-text2
+msgid "You’ve reached the limit you selected"
+msgstr "قد وصلت الى الحد الذي حددته"
+
+#: low-balance-notification-title
+msgid "Low balance"
+msgstr "رصيد منخفض"
+
+#: low-balance-notification-text
+msgid "{{remaining}} remaining phone credit"
+msgstr "{{remaining}} رصيد متبقي"
+
+#: zero-balance-message
+msgid "Balance has reached zero, no phone credit remaining."
+msgstr "رصيدك صفر، لا يوجد رصيد في جوّالك"
+
+#: not-available
+msgid "Not available"
+msgstr "غير متوفر"
+
+#: usage
+msgctxt "usage"
+msgid "Usage"
+msgstr "الاستخدام"
+
+#: internet
+msgid "Internet"
+msgstr "انترنت"
+
+#: phone
+msgid "Phone"
+msgstr "الهاتف"
+
+#: loading-interface-data
+msgid "Loading interface data. Please retry in a while."
+msgstr "جارِ تحميل واجهة البيانات. يرجى إعادة المحاولة بعد حين."
+
+#: verbose-chart-date-format
+msgid "{{em-month}} {{monthday-number}}"
+msgstr "{{em-month}} {{monthday-number}}"
+
+#. # Specif format for CC, string in format Today|Yesterday|<WeekDay>, hh:mm
+#: day-hour-format
+msgid "{{day}}, {{time}}"
+msgstr "{{day}}, {{time}}"
+
+#. # Localized units
+#: B
+msgid "B"
+msgstr "B"
+
+#: KB
+msgid "KB"
+msgstr "كيلو بايت"
+
+#: MB
+msgid "MB"
+msgstr "ميغا بايت"
+
+#: GB
+msgid "GB"
+msgstr "جيجا بايت"
+
+#~ msgid "Set"
+#~ msgstr "ضبط"
+
+#~ msgid "Set day"
+#~ msgstr "ضبط اليوم"
+
+#~ msgid "Set date"
+#~ msgstr "ضبط التاريخ"
+
+#~ msgid "Mon"
+#~ msgstr "إثنين"
+
+#~ msgid "Tue"
+#~ msgstr "ثلاثاء"
+
+#~ msgid "Wed"
+#~ msgstr "أربعاء"
+
+#~ msgid "Thu"
+#~ msgstr "خميس"
+
+#~ msgid "Fri"
+#~ msgstr "جمعة"
+
+#~ msgid "Sat"
+#~ msgstr "سبت"
+
+#~ msgid "Sun"
+#~ msgstr "أحد"
+
+#~ msgid "%b %e"
+#~ msgstr "%b %e"
+
+#~ msgid "Telephony"
+#~ msgstr "مهاتفة"
+
+#~ msgctxt "tracking-period-setup-title"
+#~ msgid "Reset tracking"
+#~ msgstr "إعادة ضبط التتبع"
+
+#~ msgid "Select period start day"
+#~ msgstr "حدد يوم بداية المدة"
+
+#~ msgid "Select period start date"
+#~ msgstr "حدد تاريخ بداية المدة"
+
+#~ msgid "3G data usage"
+#~ msgstr "استخدام معلومات 3G"
+
+#~ msgid "3G usage"
+#~ msgstr "استخدام معلومات 3G"
+
+#~ msgid "Select your plan type"
+#~ msgstr "اختر نوع خطك"
+
+#~ msgid "I’m Pre-paid / Controle"
+#~ msgstr "مدفوع مسبقا/تحكم"
+
+#~ msgid "Set balance reminders"
+#~ msgstr "تعيين تذكيرات الرصيد"
+
+#~ msgid "Set Internet report and reminders"
+#~ msgstr "تعيين تذكيرات و تقارير الانترنت"
+
+#~ msgid "Set Internet reminders"
+#~ msgstr "تعيين تذكيرات الانترنت"
+
+#~ msgid "Set a data use reminder"
+#~ msgstr "تعيين تذكير استخدام البيانات"
+
+#~ msgid "Set data report and reminder"
+#~ msgstr "تعيين تذكير تقرير البيانات"
+
+#~ msgid "Set internet data report"
+#~ msgstr "تعيين تقرير بيانات الانترنت"
+
+#~ msgctxt "reset-tracking"
+#~ msgid "Reset tracking"
+#~ msgstr "استرداد التتبع"
+
+#~ msgid "Start keeping track of your phone and data activity."
+#~ msgstr "ابدء تتبع جوّالك و استخدام البيانات."
+
+#~ msgctxt "new-sim-inserted"
+#~ msgid "New SIM inserted"
+#~ msgstr "تم إدخال SIM جديدة"
+
+#~ msgid "New {{carrier}} SIM inserted"
+#~ msgstr "تم ادخال SIM جديدة لـ {{carrier}}"
+
+#~ msgid "Setup phone and data report"
+#~ msgstr "اعداد تقرير بيانات الجوّال والإنترنت"
+
+#~ msgid "Phone report unavailable, setup data report"
+#~ msgstr "تقرير الجوّال غير متوفر، أعد تقرير بيانات"

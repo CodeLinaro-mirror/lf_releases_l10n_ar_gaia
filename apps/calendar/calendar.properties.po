@@ -1,0 +1,830 @@
+#. extracted from ./apps/calendar/calendar.properties
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2014-06-07 16:25+0100\n"
+"PO-Revision-Date: 2014-06-20 09:15+0000\n"
+"Last-Translator: Ahmed <nefzaoui.ahmed@hotmail.com>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n>=3 && "
+"n<=10 ? 3 : n>=11 && n<=99 ? 4 : 5;\n"
+"X-Generator: Translate Toolkit 1.12.0-alpha1\n"
+"X-Accelerator-Marker: &\n"
+"X-Merge-On: location\n"
+"X-POOTLE-MTIME: 1403255718.000000\n"
+
+#. # generic
+#: back
+msgid "Back"
+msgstr "رجوع"
+
+#: save
+msgid "Save"
+msgstr "حِفظ"
+
+#: hide
+msgid "Hide"
+msgstr "إخفاء"
+
+#: cancel
+msgid "Cancel"
+msgstr "إلغاء"
+
+#: confirm
+msgid "Confirm"
+msgstr "تأكيد"
+
+#: done
+msgid "Done"
+msgstr "تم"
+
+#: events
+msgid "Events"
+msgstr "احداث"
+
+#: edit
+msgid "Edit"
+msgstr "حرّر"
+
+#: allday-events
+msgid "All-day Events"
+msgstr "جميع أحداث اليوم"
+
+#: no-events
+msgid "No Events"
+msgstr "لا يوجد أحداث"
+
+#. # first time use hints
+#: hint-swipe-action
+msgid "Swipe"
+msgstr "مرر بإصبعك"
+
+#: hint-swipe-to-navigate
+msgid "to navigate between calendar dates."
+msgstr "للتنقل بين تواريخ التقويم."
+
+#. # time view selector
+#: show-today
+msgid "Today"
+msgstr "اليوم"
+
+#: show-month-view
+msgid "Month"
+msgstr "شهر"
+
+#: show-week-view
+msgid "Week"
+msgstr "أسبوع"
+
+#: show-day-view
+msgid "Day"
+msgstr "يوم"
+
+#. # settings
+#: settings-show
+msgctxt "settings-show"
+msgid "Settings"
+msgstr "الإعدادات"
+
+#: settings-hide
+msgid "Hide settings"
+msgstr "أخفِ الإعدادات"
+
+#. # view/add/edit records
+#: add-account
+msgid "Add an account"
+msgstr "أضف حساباً"
+
+#: new-event
+msgid "Add event"
+msgstr "إضافة حدث"
+
+#: view-event-header
+msgid "Event"
+msgstr "حدث"
+
+#: new-event-header
+msgid "Add Event"
+msgstr "أضف حدث"
+
+#: edit-event-header
+msgid "Edit Event"
+msgstr "حرّر الحدث "
+
+#. # account
+#: account-header
+msgid "Account"
+msgstr "الحساب"
+
+#: account-list-header
+msgid "Accounts"
+msgstr "الحسابات"
+
+#. # advanced settings
+#: advanced-settings-short
+msgctxt "advanced-settings-short"
+msgid "Settings"
+msgstr "إعدادات"
+
+#: advanced-settings-header
+msgid "Calendar Settings"
+msgstr "إعدادات التقويم"
+
+#: advanced-settings-personalization
+msgid "Personalization"
+msgstr "تخصيص"
+
+#: advanced-settings-reminders
+msgid "Reminders"
+msgstr "التذكيرات"
+
+#: advanced-settings-add-account
+msgid "Add Account"
+msgstr "أضف حسابا"
+
+#. # create account
+#: field-user.placeholder
+msgid "Username"
+msgstr "إسم المستخدم"
+
+#: field-password.placeholder
+msgid "Password"
+msgstr "كلمة السّر"
+
+#: field-full-url.placeholder
+msgid "URL"
+msgstr "العنوان"
+
+#: modify-account-setting-up
+msgid "Please wait while your account is set up"
+msgstr "الرجاء الانتظار حتى يتم اعداد حسابك"
+
+#: modify-account-unable-to-sync
+msgid "Unable to sync"
+msgstr "غير قادر على التزامن"
+
+#: modify-account-sign-in
+msgid "Sign in"
+msgstr "تسجيل الدخول"
+
+#. # presets
+#: preset-caldav
+msgid "CalDav"
+msgstr "CalDav"
+
+#: preset-yahoo
+msgid "Yahoo!"
+msgstr "Yahoo!"
+
+#: preset-google
+msgid "Google"
+msgstr "Google"
+
+#: preset-local
+msgctxt "preset-local"
+msgid "Offline calendar"
+msgstr "تقويم دون اتصال "
+
+#. # note this does not need to be localized
+#. # it is highly unlikely we will ship with this value.
+#: preset-mozilla
+msgid "Mozilla Zimbra"
+msgstr "موزيلا زِمبرا"
+
+#: calendar-local
+msgctxt "calendar-local"
+msgid "Offline calendar"
+msgstr "تقويم دون متصل"
+
+#. # create event
+#: event-title.placeholder
+msgid "Title"
+msgstr "العنوان"
+
+#: event-location.placeholder
+msgid "Where?"
+msgstr "أين؟"
+
+#: event-description.placeholder
+msgid "Notes"
+msgstr "الملاحظات"
+
+#: event-is-allday
+msgid "All day event?"
+msgstr "جميع أحداث اليوم؟"
+
+#: event-start-date.placeholder
+msgid "Start date"
+msgstr "تاريخ البدء"
+
+#: event-end-date.placeholder
+msgid "End date"
+msgstr "تاريخ الإنتهاء"
+
+#: event-start-time.placeholder
+msgid "Start time"
+msgstr "توقيت البدء"
+
+#: event-end-time.placeholder
+msgid "End time"
+msgstr "توقيت الإنتهاء"
+
+#: event-delete
+msgid "Delete event"
+msgstr "حذف الحدث"
+
+#. # remove account
+#: remove-account-data
+msgid "Remove local data"
+msgstr "حذف البيانات المحلية"
+
+#: remove-account-dialog
+msgid "Remove account"
+msgstr "حذف الحساب"
+
+#: remove-account-dialog-details
+msgid ""
+"Removing this account will also remove your local copy of associated "
+"calendars and events."
+msgstr "حذف هذا الحساب يؤدي إلى حذف كل نسخك المحلية للتقويمات و الأحداث"
+
+#. # sync button in settings drawer
+#. # This sync button uses an icon for display, so this text is only
+#. # for accessibility purposes, not visible to the eye.
+#: drawer-sync-button
+msgid "Sync"
+msgstr "مزامنة"
+
+#. # sync
+#: sync-frequency
+msgid "Sync Calendar"
+msgstr "مزامنة التقويم"
+
+#: sync-frequency-manual.textContent
+msgid "Manually"
+msgstr "يدوياُ"
+
+#: sync-frequency-15min.textContent
+msgid "15 min"
+msgstr "١٥ دقيقة"
+
+#: sync-frequency-30min.textContent
+msgid "30 min"
+msgstr "٣٠ دقيقة"
+
+#: sync-frequency-hourly.textContent
+msgid "Each hour"
+msgstr "كل ساعة"
+
+#. # duration time of events
+#. # startDate and endDate use the `longDateFormat` format.
+#. # startTime and endTime use the `shortTimeFormat` format.
+#. # `<br>` (line break) used for presentation.
+#: one-day-duration
+msgid "{{startDate}}<br>from {{startTime}} to {{endTime}}"
+msgstr "{{startDate}}<br> من  {{startTime}} إلى {{endTime}}"
+
+#: multiple-day-duration
+msgid "From {{startTime}} {{startDate}}<br>to {{endTime}} {{endDate}}"
+msgstr "من {{startTime}} {{startDate}}<br> إلى {{endTime}} {{endDate}}"
+
+#: one-all-day-duration
+msgid "All day<br>{{startDate}}"
+msgstr "كل الأيام <br>{{startDate}}"
+
+#: multiple-all-day-duration
+msgid "All day from {{startDate}}<br>to {{endDate}}"
+msgstr "كل الأيام من {{startDate}}<br> إلى {{endDate}}"
+
+#. # alarms for event view/edit
+#: none
+msgid "None"
+msgstr "لا يوجد"
+
+#: reminder
+msgid "Reminder:"
+msgstr "تذكير:"
+
+#: remind-me
+msgid "Remind me"
+msgstr "ذكّرني"
+
+#: alarm-at-event-standard
+msgid "At time of event"
+msgstr "في وقت الحدث"
+
+#: alarm-at-event-allday
+msgid "On day of event"
+msgstr "في يوم الحدث"
+
+#. # alarms
+#: alarm-start-notice
+msgid "{{title}} starting {{distance}}"
+msgstr "{{title}} يبدأ {{distance}}"
+
+#: alarm-started-notice
+msgid "{{title}} started {{distance}}"
+msgstr "{{title}} بَدَأ {{distance}}"
+
+#. # relative times (before/after)
+#: minutes-before
+msgctxt "minutes-before"
+msgid "{[ plural(value) ]}"
+msgstr "{[ plural(value) ]}"
+
+#: minutes-before[zero]
+msgid "0 minutes before"
+msgstr "قبل 0 دقيقة"
+
+#: minutes-before[one]
+msgid "1 minute before"
+msgstr "قبل دقيقة واحدة"
+
+#: minutes-before[two]
+msgctxt "minutes-before[two]"
+msgid "{{value}} minutes before"
+msgstr "قبل دقيقتين"
+
+#: minutes-before[few]
+msgctxt "minutes-before[few]"
+msgid "{{value}} minutes before"
+msgstr "قبل {{value}} دقائق"
+
+#: minutes-before[many]
+msgctxt "minutes-before[many]"
+msgid "{{value}} minutes before"
+msgstr "قبل {{value}} دقائق"
+
+#: minutes-before[other]
+msgctxt "minutes-before[other]"
+msgid "{{value}} minutes before"
+msgstr "قبل {{value}} دقائق"
+
+#: hours-before
+msgctxt "hours-before"
+msgid "{[ plural(value) ]}"
+msgstr "{[ plural(value) ]}"
+
+#: hours-before[zero]
+msgid "0 hours before"
+msgstr "قبل 0 ساعة"
+
+#: hours-before[one]
+msgid "1 hour before"
+msgstr "قبل ساعة واحدة"
+
+#: hours-before[two]
+msgctxt "hours-before[two]"
+msgid "{{value}} hours before"
+msgstr "قبل ساعتين"
+
+#: hours-before[few]
+msgctxt "hours-before[few]"
+msgid "{{value}} hours before"
+msgstr "قبل {{value}} ساعات"
+
+#: hours-before[many]
+msgctxt "hours-before[many]"
+msgid "{{value}} hours before"
+msgstr "قبل {{value}} ساعة"
+
+#: hours-before[other]
+msgctxt "hours-before[other]"
+msgid "{{value}} hours before"
+msgstr "قبل {{value}} ساعات"
+
+#: days-before
+msgctxt "days-before"
+msgid "{[ plural(value) ]}"
+msgstr "{[ plural(value) ]}"
+
+#: days-before[zero]
+msgid "0 days before"
+msgstr "قبل 0 يوم"
+
+#: days-before[one]
+msgid "1 day before"
+msgstr "قبل يوم واحد"
+
+#: days-before[two]
+msgctxt "days-before[two]"
+msgid "{{value}} days before"
+msgstr "قبل يومين"
+
+#: days-before[few]
+msgctxt "days-before[few]"
+msgid "{{value}} days before"
+msgstr "قبل {{value}} أيام"
+
+#: days-before[many]
+msgctxt "days-before[many]"
+msgid "{{value}} days before"
+msgstr "قبل {{value}} يوم"
+
+#: days-before[other]
+msgctxt "days-before[other]"
+msgid "{{value}} days before"
+msgstr "قبل {{value}} يوم"
+
+#: weeks-before
+msgctxt "weeks-before"
+msgid "{[ plural(value) ]}"
+msgstr "{[ plural(value) ]}"
+
+#: weeks-before[zero]
+msgid "0 weeks before"
+msgstr "قبل 0 أسابيع"
+
+#: weeks-before[one]
+msgid "1 week before"
+msgstr "قبل أسبوع واحد"
+
+#: weeks-before[two]
+msgctxt "weeks-before[two]"
+msgid "{{value}} weeks before"
+msgstr "قبل أسبوعين"
+
+#: weeks-before[few]
+msgctxt "weeks-before[few]"
+msgid "{{value}} weeks before"
+msgstr "قبل {{value}} أسابيع"
+
+#: weeks-before[many]
+msgctxt "weeks-before[many]"
+msgid "{{value}} weeks before"
+msgstr "قبل {{value}} أسبوع"
+
+#: weeks-before[other]
+msgctxt "weeks-before[other]"
+msgid "{{value}} weeks before"
+msgstr "قبل {{value}} أسبوع"
+
+#: months-before
+msgctxt "months-before"
+msgid "{[ plural(value) ]}"
+msgstr "{[ plural(value) ]}"
+
+#: months-before[zero]
+msgid "0 months before"
+msgstr "قبل 0 شهر"
+
+#: months-before[one]
+msgid "1 month before"
+msgstr "قبل شهر واحد"
+
+#: months-before[two]
+msgctxt "months-before[two]"
+msgid "{{value}} months before"
+msgstr "قبل شهرين"
+
+#: months-before[few]
+msgctxt "months-before[few]"
+msgid "{{value}} months before"
+msgstr "قبل {{value}} أشهر"
+
+#: months-before[many]
+msgctxt "months-before[many]"
+msgid "{{value}} months before"
+msgstr "قبل {{value}} شهر"
+
+#: months-before[other]
+msgctxt "months-before[other]"
+msgid "{{value}} months before"
+msgstr "قبل {{value}} شهر"
+
+#: years-before
+msgctxt "years-before"
+msgid "{[ plural(value) ]}"
+msgstr "{[ plural(value) ]}"
+
+#: years-before[zero]
+msgid "0 years before"
+msgstr "قبل 0 سنة"
+
+#: years-before[one]
+msgid "1 year before"
+msgstr "قبل سنة واحدة"
+
+#: years-before[two]
+msgctxt "years-before[two]"
+msgid "{{value}} years before"
+msgstr "قبل سنتين"
+
+#: years-before[few]
+msgctxt "years-before[few]"
+msgid "{{value}} years before"
+msgstr "قبل {{value}} سنوات"
+
+#: years-before[many]
+msgctxt "years-before[many]"
+msgid "{{value}} years before"
+msgstr "قبل {{value}} سنة"
+
+#: years-before[other]
+msgctxt "years-before[other]"
+msgid "{{value}} years before"
+msgstr "قبل {{value}} سنة"
+
+#: minutes-after
+msgctxt "minutes-after"
+msgid "{[ plural(value) ]}"
+msgstr "{[ plural(value) ]}"
+
+#: minutes-after[zero]
+msgid "0 minutes after"
+msgstr "بعد 0 دقيقة"
+
+#: minutes-after[one]
+msgid "1 minute after"
+msgstr "بعد دقيقة واحدة"
+
+#: minutes-after[two]
+msgctxt "minutes-after[two]"
+msgid "{{value}} minutes after"
+msgstr "بعد دقيقتين"
+
+#: minutes-after[few]
+msgctxt "minutes-after[few]"
+msgid "{{value}} minutes after"
+msgstr "بعد {{value}} دقائق"
+
+#: minutes-after[many]
+msgctxt "minutes-after[many]"
+msgid "{{value}} minutes after"
+msgstr "بعد {{value}} دقيقة"
+
+#: minutes-after[other]
+msgctxt "minutes-after[other]"
+msgid "{{value}} minutes after"
+msgstr "بعد {{value}} دقيقة"
+
+#: hours-after
+msgctxt "hours-after"
+msgid "{[ plural(value) ]}"
+msgstr "{[ plural(value) ]}"
+
+#: hours-after[zero]
+msgid "0 hours after"
+msgstr "بعد 0 ساعة"
+
+#: hours-after[one]
+msgid "1 hour after"
+msgstr "بعد ساعة واحدة"
+
+#: hours-after[two]
+msgctxt "hours-after[two]"
+msgid "{{value}} hours after"
+msgstr "بعد ساعتين"
+
+#: hours-after[few]
+msgctxt "hours-after[few]"
+msgid "{{value}} hours after"
+msgstr "بعد {{value}} ساعات"
+
+#: hours-after[many]
+msgctxt "hours-after[many]"
+msgid "{{value}} hours after"
+msgstr "بعد {{value}} ساعة"
+
+#: hours-after[other]
+msgctxt "hours-after[other]"
+msgid "{{value}} hours after"
+msgstr "بعد {{value}} ساعة"
+
+#: days-after
+msgctxt "days-after"
+msgid "{[ plural(value) ]}"
+msgstr "{[ plural(value) ]}"
+
+#: days-after[zero]
+msgid "0 days after"
+msgstr "بعد 0 يوم"
+
+#: days-after[one]
+msgid "1 day after"
+msgstr "بعد يوم واحد"
+
+#: days-after[two]
+msgctxt "days-after[two]"
+msgid "{{value}} days after"
+msgstr "بعد يومين"
+
+#: days-after[few]
+msgctxt "days-after[few]"
+msgid "{{value}} days after"
+msgstr "بعد {{value}} أيام"
+
+#: days-after[many]
+msgctxt "days-after[many]"
+msgid "{{value}} days after"
+msgstr "بعد {{value}} يوم"
+
+#: days-after[other]
+msgctxt "days-after[other]"
+msgid "{{value}} days after"
+msgstr "بعد {{value}} يوم"
+
+#: weeks-after
+msgctxt "weeks-after"
+msgid "{[ plural(value) ]}"
+msgstr "{[ plural(value) ]}"
+
+#: weeks-after[zero]
+msgid "0 weeks after"
+msgstr "بعد 0 أسبوع"
+
+#: weeks-after[one]
+msgid "1 week after"
+msgstr "بعد أسبوع واحد"
+
+#: weeks-after[two]
+msgctxt "weeks-after[two]"
+msgid "{{value}} weeks after"
+msgstr "بعد أسبوعين"
+
+#: weeks-after[few]
+msgctxt "weeks-after[few]"
+msgid "{{value}} weeks after"
+msgstr "بعد {{value}} أسابيع"
+
+#: weeks-after[many]
+msgctxt "weeks-after[many]"
+msgid "{{value}} weeks after"
+msgstr "بعد {{value}} أسبوع"
+
+#: weeks-after[other]
+msgctxt "weeks-after[other]"
+msgid "{{value}} weeks after"
+msgstr "بعد {{value}} أسبوع"
+
+#: months-after
+msgctxt "months-after"
+msgid "{[ plural(value) ]}"
+msgstr "{[ plural(value) ]}"
+
+#: months-after[zero]
+msgid "0 months after"
+msgstr "بعد 0 شهر"
+
+#: months-after[one]
+msgid "1 month after"
+msgstr "بعد شهر واحد"
+
+#: months-after[two]
+msgctxt "months-after[two]"
+msgid "{{value}} months after"
+msgstr "بعد شهرين"
+
+#: months-after[few]
+msgctxt "months-after[few]"
+msgid "{{value}} months after"
+msgstr "بعد {{value}} أشهر"
+
+#: months-after[many]
+msgctxt "months-after[many]"
+msgid "{{value}} months after"
+msgstr "بعد {{value}} شهر"
+
+#: months-after[other]
+msgctxt "months-after[other]"
+msgid "{{value}} months after"
+msgstr "بعد {{value}} شهر"
+
+#: years-after
+msgctxt "years-after"
+msgid "{[ plural(value) ]}"
+msgstr "{[ plural(value) ]}"
+
+#: years-after[zero]
+msgid "0 years after"
+msgstr "بعد 0 سنة"
+
+#: years-after[one]
+msgid "1 year after"
+msgstr "بعد سنة واحدة"
+
+#: years-after[two]
+msgctxt "years-after[two]"
+msgid "{{value}} years after"
+msgstr "بعد سنتين"
+
+#: years-after[few]
+msgctxt "years-after[few]"
+msgid "{{value}} years after"
+msgstr "بعد {{value}} سنوات"
+
+#: years-after[many]
+msgctxt "years-after[many]"
+msgid "{{value}} years after"
+msgstr "بعد {{value}} سنة"
+
+#: years-after[other]
+msgctxt "years-after[other]"
+msgid "{{value}} years after"
+msgstr "بعد {{value}} سنة"
+
+#. # Date formatting details (http://pubs.opengroup.org/onlinepubs/007908799/xsh/strftime.html)
+#: hour-format
+msgid "%I %p"
+msgstr "%I %p"
+
+#: hour-allday
+msgid "All Day"
+msgstr "طول اليوم"
+
+#: current-time
+msgid "%I:%M"
+msgstr "%I:%M"
+
+#. # Default header used in month view / week view
+#: multi-month-view-header-format
+msgid "%b %Y"
+msgstr "%b %Y"
+
+#. # Header format used for in the day view.
+#: day-view-header-format
+msgid "%b %e, %A"
+msgstr "%b %e, %A"
+
+#. # Header used on month view before the event list (selected day date)
+#: months-day-view-header-format
+msgid "%A, %b %e"
+msgstr "%A, %b %e"
+
+#. # Date format in the event detail view.
+#: longDateFormat
+msgid "%A, %B %d, %Y"
+msgstr "%A, %B %d, %Y"
+
+#. #errors
+#: error-start-after-end
+msgid "End date must come after start date"
+msgstr "تاريخ الانتهاء يجب أن يكون بعد تاريخ البدء"
+
+#: error-unauthenticated
+msgid "Wrong login and/or password"
+msgstr "اسم المستخدم أو كلمة السِّر غير صحيحة"
+
+#: error-internal-server-error
+msgid "Server error. Check your login and try again."
+msgstr "خطأ في الخادم. تحقق من تسجيل دخولك وحاول مرة أخرى."
+
+#: error-default
+msgid "Something is wrong. Try again later."
+msgstr "هنالك خطأ. حاول مرة أخرى."
+
+#: error-offline
+msgid "No connection. Check your network configuration and try again."
+msgstr "لا يوجد اتصال. تحقق من اعدادت الشبكة وحاول مرة أخرى."
+
+#: error-account-exist
+msgid "This account already exists."
+msgstr "هذا الحساب موجود مسبقاً."
+
+#. # notification errors
+#: notification-error-sync-title
+msgid "Calendar sync error"
+msgstr "خطأ في تزامن التقويم"
+
+#: notification-error-sync-description
+msgid "Tap for more info"
+msgstr "انقر لمزيد من المعلومات"
+
+#~ msgid "From: "
+#~ msgstr "من:"
+
+#~ msgid "To: "
+#~ msgstr "إلى:"
+
+#~ msgid "%IA"
+#~ msgstr "%IA"
+
+#~ msgid "%IP"
+#~ msgstr "%IP"
+
+#~ msgid "%B %Y"
+#~ msgstr "%B %Y"
+
+#~ msgid "Calendars"
+#~ msgstr "التقويمات"
+
+#~ msgid "Calendar settings"
+#~ msgstr "إعدادات التقويم"
+
+#~ msgid "No connection. Check your Wi-Fi and try again."
+#~ msgstr "لا يوجد اتصال. تحقق من الواي فاي وحاول مرة أخرى."
+
+#~ msgctxt "advanced-settings-header"
+#~ msgid "Calendar settings"
+#~ msgstr "إعدادات التقويم"
+
+#~ msgid "%A %e %B %Y"
+#~ msgstr "%A %e %B %Y"
+
+#~ msgid "%B "
+#~ msgstr "%B"

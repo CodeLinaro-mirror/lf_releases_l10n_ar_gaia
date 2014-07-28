@@ -1,0 +1,130 @@
+#. extracted from ./apps/keyboard/keyboard.properties
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2014-05-14 21:20+0100\n"
+"PO-Revision-Date: 2014-06-02 09:12+0000\n"
+"Last-Translator: Rami <rami@vrami.net>\n"
+"Language-Team: none\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n>=3 && "
+"n<=10 ? 3 : n>=11 && n<=99 ? 4 : 5;\n"
+"X-Generator: Translate Toolkit 1.12.0-alpha1\n"
+"X-Accelerator-Marker: &\n"
+"X-Merge-On: location\n"
+"X-POOTLE-MTIME: 1401700377.000000\n"
+
+#: title
+msgid "Keyboard"
+msgstr "لوحة المفاتيح"
+
+#: ok
+msgid "OK"
+msgstr "موافق"
+
+#: keyboardSettings
+msgid "Keyboard settings"
+msgstr "إعدادات                "
+
+#: vibration
+msgid "Vibration"
+msgstr "إهتزاز"
+
+#: clickSound
+msgid "Click sound"
+msgstr "صوت النقرة"
+
+#: autoCorrect
+msgid "Auto correction"
+msgstr "التصحيح التلقائي"
+
+#: wordSuggestion
+msgid "Word suggestion"
+msgstr "اقتراح الكلمات"
+
+#. # Accessibility strings
+#. # LOCALIZATION NOTE (wordSuggestions): The name of the section above the
+#. # keyboard where the word suggestions appear. This is read out to screen reader
+#. # users when they put a finger in that area.
+#: wordSuggestions
+msgid "Word suggestions"
+msgstr "اقتراح الكلمات"
+
+#. # LOCALIZATION NOTE (dismiss): The "x" button that closes the word suggestions.
+#: dismiss
+msgid "Dismiss"
+msgstr "ارفض"
+
+#. # Key labels, used by the screen reader to correctly pronounce special and
+#. # punctuation keys.
+#: alternateLayoutKey
+msgid "more numbers and symbols"
+msgstr "أرقام و رموز اخرى"
+
+#: basicLayoutKey
+msgid "letters"
+msgstr "حروف"
+
+#: upperCaseKey
+msgid "shift"
+msgstr "إزاحة"
+
+#: backSpaceKey
+msgid "delete"
+msgstr "حدف"
+
+#: spaceKey
+msgid "space"
+msgstr "فراغ"
+
+#: returnKey
+msgid "return"
+msgstr "عودة"
+
+#: periodKey
+msgid "period"
+msgstr "دورة"
+
+#: commaKey
+msgid "comma"
+msgstr "فاصلة"
+
+#: colonKey
+msgid "colon"
+msgstr "نقطتان"
+
+#: semicolonKey
+msgid "semicolon"
+msgstr "فاصلة منقوطة"
+
+#: questionMarkKey
+msgid "question mark"
+msgstr "إشارة إستفهام"
+
+#: exclamationPointKey
+msgid "exclamation point"
+msgstr "إشارة تعجب"
+
+#: leftBracketKey
+msgid "left bracket"
+msgstr "قوس أيسر"
+
+#: rightBracketKey
+msgid "right bracket"
+msgstr "قوس أيمن"
+
+#: doubleQuoteKey
+msgid "double quote"
+msgstr "علامة تنصيص مزدوجة"
+
+#: leftDoubleAngleQuoteKey
+msgid "left double angle quote"
+msgstr "علامة إقتباس مزدوجة يسرى"
+
+#: rightDoubleAngleQuoteKey
+msgid "right double angle quote"
+msgstr "علامة إقتباس مزدوجة يمنى"

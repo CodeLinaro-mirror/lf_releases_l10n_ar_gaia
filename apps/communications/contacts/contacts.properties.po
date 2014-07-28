@@ -1,0 +1,1020 @@
+#. extracted from ./apps/communications/contacts/contacts.properties
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2014-06-24 11:19+0100\n"
+"PO-Revision-Date: 2014-06-20 09:16+0000\n"
+"Last-Translator: Abdelrahman  <abood.fcb@hotmail.com>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n>=3 && "
+"n<=10 ? 3 : n>=11 && n<=99 ? 4 : 5;\n"
+"X-Generator: Translate Toolkit 1.12.0-alpha1\n"
+"X-Accelerator-Marker: &\n"
+"X-Merge-On: location\n"
+"X-POOTLE-MTIME: 1403255766.000000\n"
+
+#: add
+msgid "Add"
+msgstr "إضافة"
+
+#: call
+msgid "Call"
+msgstr "إتصال"
+
+#: edit
+msgid "Edit"
+msgstr "تعديل"
+
+#: cancel
+msgid "Cancel"
+msgstr "إلغاء"
+
+#: done
+msgid "Done"
+msgstr "تم"
+
+#: ok
+msgid "OK"
+msgstr "موافق"
+
+#: update
+msgid "Update"
+msgstr "تحديث"
+
+#: retry
+msgid "Retry"
+msgstr "محاولة مرة أخرى"
+
+#. # Menus and dialog strings
+#: contacts
+msgctxt "contacts"
+msgid "Contacts"
+msgstr "جهات الاتصال"
+
+#: addContact
+msgid "Add contact"
+msgstr "إضافة جهة اتصال"
+
+#: deleteContact
+msgid "Delete contact"
+msgstr "حذف جهة اتصال"
+
+#: selectContact
+msgid "Select contact"
+msgstr "حدد جهة اتصال"
+
+#: selectAll
+msgid "Select all"
+msgstr "تحديد الكل"
+
+#: deselectAll
+msgid "Deselect all"
+msgstr "ألغ أختيار الكل"
+
+#: editContact
+msgid "Edit contact"
+msgstr "تحرير جهة اتصال"
+
+#: deleteConfirmMsg
+msgid "Delete contact?"
+msgstr "حذف جهة اتصال؟"
+
+#: remove
+msgid "Remove"
+msgstr "إزالة"
+
+#: delete
+msgctxt "delete"
+msgid "Delete"
+msgstr "احذف"
+
+#: comments
+msgid "Comments"
+msgstr "تعليقات"
+
+#: no_contact_phones
+msgid "This contact does not have a phone number"
+msgstr "جهة الإتصال لا تحتوي رقم هاتف"
+
+#: no_contact_email
+msgid "This contact does not have an email address"
+msgstr "جهة الإتصال لاتحتوي على بريد إلكتروني"
+
+#: removePhotoConfirm
+msgid "Remove contact picture?"
+msgstr "إزالة صورة جهة الإتصال؟"
+
+#: loadingContacts
+msgid "Loading contacts…"
+msgstr "جارِ تحميل جهات الاتصال..."
+
+#. # LOCALIZATION NOTE(noContactsActivity): Shown when using the context menu to add
+#. # a number from your call list to a contact, and your contacts list is empty.
+#: noContactsActivity
+msgid "Cannot add to contact as your contact list is empty"
+msgstr "لا يمكن الإضافة إلى جهات الإتصال بما أنك لا تملك أي جهات إتصال مسبقا"
+
+#. # Contact fields
+#: noName
+msgid "No name"
+msgstr "لا يوجد اسم"
+
+#: givenName.placeholder
+msgid "Name"
+msgstr "الاسم"
+
+#: familyName.placeholder
+msgid "Last name"
+msgstr "إسم العائلة"
+
+#: tel.placeholder
+msgid "Phone"
+msgstr "الهاتف"
+
+#: carrier
+msgctxt "carrier"
+msgid "Carrier"
+msgstr "جوَّال"
+
+#: separator
+msgid ","
+msgstr ","
+
+#: carrier.placeholder
+msgctxt "carrier.placeholder"
+msgid "Carrier"
+msgstr "جوَّال"
+
+#: email
+msgctxt "email"
+msgid "Email"
+msgstr "البريد الالكتروني"
+
+#: email.placeholder
+msgctxt "email.placeholder"
+msgid "Email"
+msgstr "البريد الالكتروني"
+
+#: streetAddress.placeholder
+msgid "Street"
+msgstr "الشارع"
+
+#: postalCode.placeholder
+msgid "Zip code"
+msgstr "الرمز البريدي"
+
+#: locality.placeholder
+msgid "City"
+msgstr "المدينة"
+
+#: countryName.placeholder
+msgid "Country"
+msgstr "الدولة"
+
+#: comment.placeholder
+msgid "Comment"
+msgstr "تعليق"
+
+#: org.placeholder
+msgid "Company"
+msgstr "الشركة"
+
+#: custom.placeholder
+msgid "Custom"
+msgstr "مخصص"
+
+#: date
+msgctxt "date"
+msgid "Date"
+msgstr "التاريخ"
+
+#: date-span-placeholder
+msgctxt "date-span-placeholder"
+msgid "Date"
+msgstr "التاريخ"
+
+#: date.placeholder
+msgctxt "date.placeholder"
+msgid "Date"
+msgstr "التاريخ"
+
+#: birthday
+msgid "Birthday"
+msgstr "تاريخ الميلاد"
+
+#. # see http://pubs.opengroup.org/onlinepubs/007908799/xsh/strftime.html
+#: dateFormat
+msgid "%B %e"
+msgstr "%B %e"
+
+#: dateOutput
+msgid "{{dayMonthFormatted}} {{year}}"
+msgstr "{{dayMonthFormatted}} {{year}}"
+
+#: anniversary
+msgid "Anniversary"
+msgstr "الذكرى السنوية"
+
+#. # Contact action buttons
+#: addPhoto
+msgid "Add Picture"
+msgstr "إضافة صورة"
+
+#: addPhone
+msgid "Add Phone"
+msgstr "إضافة هاتف"
+
+#: addEmail
+msgid "Add Email"
+msgstr "إضافة بريد الكتروني"
+
+#: addAddress
+msgid "Add Address"
+msgstr "إضافة عنوان"
+
+#: addDate
+msgid "Add Date"
+msgstr "أضِف تاريخ"
+
+#: addComment
+msgid "Add Comment"
+msgstr "إضافة ملاحظة"
+
+#: addFavorite
+msgid "Add as Favorite"
+msgstr "إضافة للمفضلة"
+
+#: removeFavorite
+msgid "Remove as Favorite"
+msgstr "إزالة من المفضلة"
+
+#. # Field labels
+#: label
+msgid "Label"
+msgstr "ملصق"
+
+#: mobile
+msgid "Mobile"
+msgstr "جوَّال"
+
+#: home
+msgid "Home"
+msgstr "المنزل"
+
+#: work
+msgid "Work"
+msgstr "العمل"
+
+#: personal
+msgid "Personal"
+msgstr "شخصي"
+
+#: faxHome
+msgid "Fax home"
+msgstr "فاكس المنزل"
+
+#: faxOffice
+msgid "Fax office"
+msgstr "فاكس المكتب"
+
+#: faxOther
+msgid "Fax other"
+msgstr "فاكس آخر"
+
+#: another
+msgid "Another"
+msgstr "آخر"
+
+#: other
+msgid "Other"
+msgstr "آخرى"
+
+#: customTag.placeholder
+msgid "Custom tag"
+msgstr "وسم مخصص"
+
+#. # Note: For localizers. This tag indicates the current address
+#: current
+msgid "Current"
+msgstr "الحالي"
+
+#. # LOCALIZATION NOTE(itemWithLabel): Parameters in this string will be replaced
+#. # at run-time: {{label}} is the label associated to phone number or email,
+#. # item is the number/email itself. Examples for English: "Home, +123456789" or
+#. # "Work, foo@example.com".
+#: itemWithLabel
+msgid "{{label}}, {{item}}"
+msgstr "{{label}}, {{item}}"
+
+#. # Hidden information, for screen readers
+#: exit
+msgid "Exit"
+msgstr "خروج"
+
+#: expand
+msgid "Expand"
+msgstr "توسيع"
+
+#: labelName
+msgid "Name:"
+msgstr "الاسم:"
+
+#: labelLastName
+msgid "Last name:"
+msgstr "اسم العائلة:"
+
+#: labelPhoneNumber
+msgid "Phone number:"
+msgstr "رقم الهاتف:"
+
+#: labelCarrier
+msgid "Carrier:"
+msgstr "الجوَّال:"
+
+#: labelEmail
+msgid "Email:"
+msgstr "البريد الإلكتروني:"
+
+#: labelStreet
+msgid "Street:"
+msgstr "الشارع:"
+
+#: labelZip
+msgid "Zip code:"
+msgstr "الرمز البريدي:"
+
+#: labelCity
+msgid "City:"
+msgstr "المدينة:"
+
+#: labelCountry
+msgid "Country:"
+msgstr "البلد:"
+
+#: labelComment
+msgid "Comment:"
+msgstr "ملاحظة:"
+
+#: legendTitleMain
+msgid "Main information"
+msgstr "معلومات أساسية"
+
+#: legendPhones
+msgid "Phone numbers"
+msgstr "أرقام الهاتف"
+
+#: legendEmail
+msgid "Email address"
+msgstr "البريد الإلكتروني"
+
+#: legendAddress
+msgid "Address"
+msgstr "العنوان"
+
+#: settings
+msgid "Settings"
+msgstr "إعدادات"
+
+#. # search related
+#: search-contact.placeholder
+msgid "Search"
+msgstr "بحث"
+
+#: noResults
+msgid "No contacts found"
+msgstr "لم يتم العثور على جهة اتصال"
+
+#: transferContactsTitle
+msgid "Transfer Contacts"
+msgstr "نقل جهات الاتصال"
+
+#: importContactsTitle
+msgctxt "importContactsTitle"
+msgid "Import Contacts"
+msgstr "إستورد جهات الإتصال"
+
+#: importContactsButton
+msgctxt "importContactsButton"
+msgid "Import Contacts"
+msgstr "إستيراد جهات الإتصال"
+
+#: exportContactsTitle
+msgctxt "exportContactsTitle"
+msgid "Export Contacts"
+msgstr "تصدير جهات الإتصال"
+
+#: exportContactsButton
+msgctxt "exportContactsButton"
+msgid "Export Contacts"
+msgstr "تصدير جهات الإتصال"
+
+#: exportContactsAction
+msgid "Export"
+msgstr "تصدير"
+
+#. # Export
+#: simExport-title
+msgid "Export to SIM"
+msgstr "تصدير إلى SIM"
+
+#: sdExport-title
+msgid "Export to SD Card"
+msgstr "صدِّر إلى بطاقة SD"
+
+#: btExport-title
+msgid "Export to Bluetooth"
+msgstr "صدِّر إلى بلوتوث"
+
+#: sdUMSEnabled
+msgid "Cannot use SD Card because USB storage is enabled"
+msgstr "لا يمكن إستعمال بطاقة الذاكره نظرا أن وصلة الUSB فعَالة"
+
+#: exportErrorTitle
+msgid "Export error"
+msgstr "خطأ في التصدير"
+
+#: contactsExported2
+msgid "{[ plural(exported) ]}"
+msgstr "{[ plural(exported) ]}"
+
+#: contactsExported2[zero]
+msgid "No contacts exported"
+msgstr "لم تصدَر جهات الإتصال"
+
+#: contactsExported2[one]
+msgctxt "contactsExported2[one]"
+msgid "{{exported}}/{{total}} contacts exported"
+msgstr "تم تصدير{{exported}}/{{total}} جهة اتصال"
+
+#: contactsExported2[two]
+msgctxt "contactsExported2[two]"
+msgid "{{exported}}/{{total}} contacts exported"
+msgstr "تم تصدير جهتان اتصال"
+
+#: contactsExported2[few]
+msgctxt "contactsExported2[few]"
+msgid "{{exported}}/{{total}} contacts exported"
+msgstr "تم تصدير{{exported}}/{{total}} جهات اتصال"
+
+#: contactsExported2[many]
+msgctxt "contactsExported2[many]"
+msgid "{{exported}}/{{total}} contacts exported"
+msgstr "تم تصدير{{exported}}/{{total}} جهة اتصال"
+
+#: contactsExported2[other]
+msgctxt "contactsExported2[other]"
+msgid "{{exported}}/{{total}} contacts exported"
+msgstr "تم تصدير{{exported}}/{{total}} جهة اتصال"
+
+#: exportError-general
+msgid "Some error happened while exporting"
+msgstr "حدثت بعض الأخطأ أثناء التصدير"
+
+#: exportError-SD-shared
+msgctxt "exportError-SD-shared"
+msgid "Can’t access memory card because it’s shared"
+msgstr "لا يمكن الوصول للذاكرة الخارجية لأنها في وضعية المشاركة"
+
+#: exportError-SD-unavailable
+msgctxt "exportError-SD-unavailable"
+msgid "Memory card is not available"
+msgstr "بطاقة الذاكرة غير متاحة"
+
+#: exportError-SD-noSpace
+msgctxt "exportError-SD-noSpace"
+msgid "There’s not enough space on the memory card to export the contacts"
+msgstr "لا توجد مساحة كافية على بطاقة الذاكرة لتصدير جهات الاتصال"
+
+#: exportError-SIM-unavailable
+msgid "SIM card is not available"
+msgstr "بطاقة SIM غير متاحة"
+
+#: exportError-BT-shared
+msgctxt "exportError-BT-shared"
+msgid "Can’t access memory card because it’s shared"
+msgstr "لا يمكن الوصول الى بطاقة الذاكرة لأنها في وضعية المشاركة"
+
+#: exportError-BT-unavailable
+msgctxt "exportError-BT-unavailable"
+msgid "Memory card is not available"
+msgstr "بطاقة الذاكرة غير متاحة"
+
+#: exportError-BT-noSpace
+msgctxt "exportError-BT-noSpace"
+msgid "There’s not enough space on the memory card to export the contacts"
+msgstr "لا توجد مساحة كافية على بطاقة الذاكرة لتصدير جهات الاتصال"
+
+#. # Social networks
+#: social-network
+msgid "Social networks"
+msgstr "الشبكات الاجتماعية"
+
+#: social-link
+msgid "Link contact"
+msgstr "ربط جهة اتصال"
+
+#: social-unlink
+msgid "Unlink contact"
+msgstr "إلغاء ربط جهة الاتصال "
+
+#: social-unlink-confirm-title
+msgid "Do you want to unlink your friend?"
+msgstr "هل تريد إلغاء الربط مع صديقك؟"
+
+#: social-unlink-confirm-accept
+msgid "Unlink"
+msgstr "إلغاء الربط"
+
+#: facebook-import
+msgid "Import Facebook friends"
+msgstr "إستيراد أصدقاء الفيسبوك"
+
+#: show-fb-profile
+msgid "View Facebook profile"
+msgstr "عرض ملف الفيسبوك"
+
+#: msg-send
+msgid "Message"
+msgstr "رسالة"
+
+#: wall-post
+msgid "Wall post"
+msgstr "منشور جداري"
+
+#: facebook-export-forbidden
+msgid "The contact cannot be shared due to Facebook constraint."
+msgstr "لا يمكن مشاركة جهة الاتصال بسبب قيود الفيسبوك"
+
+#: otherAccount
+msgid "Other accounts"
+msgstr "حسابات أخرى"
+
+#: facebookSwitchMsg
+msgid "Sync friends"
+msgstr "مزامنة الأصدقاء"
+
+#. # value selector
+#: select_mobile
+msgid "Select mobile"
+msgstr "اختر جوٌّال"
+
+#: select_email
+msgid "Select email"
+msgstr "اختر بريد إلكتروني"
+
+#. # Settings related
+#: contactsOrderBy
+msgid "Order by last name"
+msgstr "ترتيب حسب الإسم الأخير"
+
+#: importSim2
+msgctxt "importSim2"
+msgid "SIM card"
+msgstr "بطاقة SIM"
+
+#: importGmail
+msgid "Gmail"
+msgstr "Gmail"
+
+#: bluetooth
+msgid "Bluetooth"
+msgstr "بلوتوث"
+
+#: importOutlook
+msgid "Outlook"
+msgstr "Outlook"
+
+#: fbUpdateFriends
+msgid "Update imported friends"
+msgstr "تحديث الاصدقاء المستوردين"
+
+#: cleaningFbData
+msgid "Removing Facebook data"
+msgstr "جارِ حذف بيانات الفيسبوك"
+
+#: loggingOutFb
+msgid "Logging out from Facebook"
+msgstr "جارِ تسجيل الخروج من الفيسبوك"
+
+#: cleanFbConfirmMsg
+msgid "Remove all Facebook data?"
+msgstr "حذف جميع بيانات الفيسبوك؟"
+
+#: renewPwdMsg
+msgid "Your password in Facebook has changed. Please, update it."
+msgstr "تم تغيير كلمة سِّر الفيسبوك، الرجاء تحديثها."
+
+#: notEnabledYet
+msgid "Not enabled yet"
+msgstr "غير مُفعَّل حتى الان"
+
+#: genericNoConnection
+msgid "To import contacts connect to Wi-Fi or data network"
+msgstr "لإستيراد جهات الإتصال قم بالإتصال بشبكة واي فاي أو بشبكة بيانات"
+
+#. # Used for export, just in case the strings will diverge on time
+#: simCard
+msgctxt "simCard"
+msgid "SIM card"
+msgstr "بطاقة SIM"
+
+#: memoryCard
+msgid "Memory card"
+msgstr "بطاقة الذاكرة"
+
+#: simNumber
+msgid "SIM {{number}}"
+msgstr "SIM {{number}}"
+
+#. # No contacts
+#: create-new
+msgid "Create a new contact"
+msgstr "إنشاء جهة اتصال جديده"
+
+#: import-now
+msgid "Import your contacts from SIM card or Facebook"
+msgstr "إستورد جهات الاتصال من بطاقة SIM أو من حساب الفيسبوك"
+
+#: no-contacts
+msgid "No contacts"
+msgstr "لا توجد جهات اتصال"
+
+#: start-adding
+msgid "Start adding them now"
+msgstr "إبدأ بإضافتهم الآن"
+
+#: notImported
+msgid "Not imported"
+msgstr "لم يتم الإستيراد"
+
+#: imported
+msgid "Imported"
+msgstr "إستورد"
+
+#: today
+msgid "Today"
+msgstr "اليوم"
+
+#: yesterday
+msgid "Yesterday"
+msgstr "أمس"
+
+#: messageCanceling
+msgid "Please hold on. We are canceling the ongoing operation."
+msgstr "الرجاء الإنتظار. نحن نقوم بإلغاء العملية الجارية."
+
+#: organise-contacts
+msgid "Organize Contacts"
+msgstr "تنظيم جهات الإتصال"
+
+#: find-merge-contacts
+msgid "Find duplicate contacts"
+msgstr "ابحث عن جهات الإتصال المكررة"
+
+#: preparing-contacts
+msgid "Preparing contacts"
+msgstr "جارِ تجهيز جهات الإتصال"
+
+#: exportError-SIM-NoFreeRecordFound
+msgid "SIM Card is full"
+msgstr "بطاقة SIM ممتلئة"
+
+#: exportError-SIM-CannotAccessPhoneBook
+msgid "Cannot access SIM card’s phone book"
+msgstr "لا يمكن الوصول إلى دفتر الهاتف في بطاقة SIM"
+
+#: exportError-SIM-Unavailable
+msgid "No SIM detected"
+msgstr "لم يتم إكتشاف SIM"
+
+#: exportError-SIM-GenericError
+msgid "An error occurred while exporting a contact"
+msgstr "حدث خطأ أثناء تصدير جهة الإتصال"
+
+#: noSimMsgExport
+msgid "To export contacts insert or unlock your SIM card"
+msgstr "لتصدير جهات الاتصال ادخل او فك قفل بطاقة SIM"
+
+#: noMemoryCardMsgExport
+msgid "To export contacts insert a memory card"
+msgstr "لتصدير جهات الإتصال أدخل بطاقة الذاكرة"
+
+#: ContactManagementTitle
+msgid "Contacts Management"
+msgstr "إدارة جهات الإتصال"
+
+#: DeleteTitle
+msgctxt "DeleteTitle"
+msgid "Delete"
+msgstr "احذف"
+
+#: bulkDeleteButton
+msgid "Delete Contacts"
+msgstr "حذف جهة اتصال"
+
+#: BulkDelCancel
+msgid "Contacts delete cancelled"
+msgstr "الغي حذف جهات الإتصال"
+
+#: DeletedTxt
+msgctxt "DeletedTxt"
+msgid "{[ plural(n) ]}"
+msgstr "{[ plural(n) ]}"
+
+#: DeletedTxt[zero]
+msgctxt "DeletedTxt[zero]"
+msgid "No Contact to Delete"
+msgstr "لا يوجد جهات إتصال للحذف"
+
+#: DeletedTxt[one]
+msgid "1 Contact removed"
+msgstr "جهة إتصال واحده حذفت"
+
+#: DeletedTxt[two]
+msgctxt "DeletedTxt[two]"
+msgid "{{n}} Contacts removed"
+msgstr "تم حذف جهتين إتصال"
+
+#: DeletedTxt[few]
+msgctxt "DeletedTxt[few]"
+msgid "{{n}} Contacts removed"
+msgstr "تم خذف {{n}} جهات إتصال"
+
+#: DeletedTxt[many]
+msgctxt "DeletedTxt[many]"
+msgid "{{n}} Contacts removed"
+msgstr "تم حذف {{n}} جهة إتصال"
+
+#: DeletedTxt[other]
+msgctxt "DeletedTxt[other]"
+msgid "{{n}} Contacts removed"
+msgstr "تم حذف {{n}} جهة إتصال"
+
+#: DeletingContacts
+msgid "Deleting contacts"
+msgstr "حذف جهات  الاتصال"
+
+#: ContactConfirmDel
+msgctxt "ContactConfirmDel"
+msgid "{[ plural(n) ]}"
+msgstr "{[ plural(n) ]}"
+
+#: ContactConfirmDel[zero]
+msgctxt "ContactConfirmDel[zero]"
+msgid "No Contact to Delete"
+msgstr "لا يوجد جهات إتصال للحذف"
+
+#: ContactConfirmDel[one]
+msgid "Delete 1 Contact? This cannot be undone."
+msgstr "حذف جهة إتصال واحدة ؟ هذا لا يمكن التراجع عنه."
+
+#: ContactConfirmDel[two]
+msgctxt "ContactConfirmDel[two]"
+msgid "Delete {{n}} Contacts? This cannot be undone."
+msgstr "أأحذف جهتين إتصال ؟ هذا لايمكن التراجع عنه."
+
+#: ContactConfirmDel[few]
+msgctxt "ContactConfirmDel[few]"
+msgid "Delete {{n}} Contacts? This cannot be undone."
+msgstr "حذف {{n}} جهات إتصال ؟ هذا لايمكن التراجع عنه."
+
+#: ContactConfirmDel[many]
+msgctxt "ContactConfirmDel[many]"
+msgid "Delete {{n}} Contacts? This cannot be undone."
+msgstr "حذف {{n}} جهة إتصال ؟ هذا لايمكن التراجع عنه."
+
+#: ContactConfirmDel[other]
+msgctxt "ContactConfirmDel[other]"
+msgid "Delete {{n}} Contacts? This cannot be undone."
+msgstr "حذف {{n}} جهة إتصال ؟ هذا لايمكن التراجع عنه."
+
+#: SelectedTxt
+msgctxt "SelectedTxt"
+msgid "{[ plural(n) ]}"
+msgstr "{[ plural(n) ]}"
+
+#: SelectedTxt[zero]
+msgctxt "SelectedTxt[zero]"
+msgid "Contacts"
+msgstr "جهات الاتصال"
+
+#: SelectedTxt[one]
+msgctxt "SelectedTxt[one]"
+msgid "{{n}} selected"
+msgstr "{{n}} محدد"
+
+#: SelectedTxt[two]
+msgctxt "SelectedTxt[two]"
+msgid "{{n}} selected"
+msgstr "{{n}} محدد"
+
+#: SelectedTxt[few]
+msgctxt "SelectedTxt[few]"
+msgid "{{n}} selected"
+msgstr "{{n}} محدد"
+
+#: SelectedTxt[many]
+msgctxt "SelectedTxt[many]"
+msgid "{{n}} selected"
+msgstr "{{n}} محدد"
+
+#: SelectedTxt[other]
+msgctxt "SelectedTxt[other]"
+msgid "{{n}} selected"
+msgstr "{{n}} محدد"
+
+#. # WebRTC App
+#: video
+msgid "Video"
+msgstr "فيديو"
+
+#: audio
+msgid "Audio"
+msgstr "مقطع صوتي"
+
+#~ msgid "Import SIM contacts"
+#~ msgstr "إستيراد جهات اتصال من SIM"
+
+#~ msgid "Importing SIM contacts…"
+#~ msgstr "جارِ استيراد جهات الاتصال..."
+
+#~ msgid "Reading from SIM card…"
+#~ msgstr "جارِ القراءة من بطاقة SIM..."
+
+#~ msgid "Could not import contacts from SIM"
+#~ msgstr "تعذَر إستيراد جهات الاتصال من بطاقة SIM"
+
+#~ msgid "No contacts detected on SIM to import"
+#~ msgstr "لم يتم العثور على جهات اتصال للاستيراد على شريحة الجوّال"
+
+#~ msgctxt "simContacts-imported3[one]"
+#~ msgid "Imported one contact"
+#~ msgstr "تم استيراد اسم واحد"
+
+#~ msgctxt "simContacts-imported3[two]"
+#~ msgid "Imported {{n}} contacts"
+#~ msgstr "تم إستيراد {{n}} أسماء"
+
+#~ msgctxt "simContacts-imported3[few]"
+#~ msgid "Imported {{n}} contacts"
+#~ msgstr "تم إستيراد {{n}} أسماء"
+
+#~ msgctxt "simContacts-imported3[many]"
+#~ msgid "Imported {{n}} contacts"
+#~ msgstr "تم إستيراد {{n}} أسماء"
+
+#~ msgctxt "simContacts-imported3[other]"
+#~ msgid "Imported {{n}} contacts"
+#~ msgstr "تم إستيراد {{n}} أسماء"
+
+#~ msgid "Import contacts from memory card"
+#~ msgstr "استورد جهات الاتصال من بطاقة الذاكرة"
+
+#~ msgid "Importing contacts from memory card…"
+#~ msgstr "جارِ إستيراد جهات الإتصال من بطاقة الذاكرة..."
+
+#~ msgid "Reading from memory card…"
+#~ msgstr "جارِ القراءة من بطاقة الذاكرة..."
+
+#~ msgid "Could not import contacts from memory card"
+#~ msgstr "تعذَر إستيراد جهات الاتصال من بطاقة الذاكرة"
+
+#~ msgctxt "memoryCardContacts-imported3"
+#~ msgid "{[ plural(n) ]}"
+#~ msgstr "{[ plural(n) ]}"
+
+#~ msgid "No contacts detected on memory card to import"
+#~ msgstr "لم يتم العثور على جهات اتصال للاستيراد على بطاقة الذاكرة"
+
+#~ msgctxt "memoryCardContacts-imported3[one]"
+#~ msgid "Imported one contact"
+#~ msgstr "تم استيراد جهة اتصال واحدة"
+
+#~ msgctxt "memoryCardContacts-imported3[two]"
+#~ msgid "Imported {{n}} contacts"
+#~ msgstr "تم إستيراد {{n}} جهات اتصال"
+
+#~ msgctxt "memoryCardContacts-imported3[few]"
+#~ msgid "Imported {{n}} contacts"
+#~ msgstr "تم إستيراد {{n}} أسماء"
+
+#~ msgctxt "memoryCardContacts-imported3[many]"
+#~ msgid "Imported {{n}} contacts"
+#~ msgstr "تم إستيراد {{n}} أسماء"
+
+#~ msgctxt "memoryCardContacts-imported3[other]"
+#~ msgid "Imported {{n}} contacts"
+#~ msgstr "تم إستيراد {{n}} أسماء"
+
+#~ msgid "{{current}}/{{total}}"
+#~ msgstr "{{current}}/{{total}}"
+
+#~ msgid "Facebook"
+#~ msgstr "فيسبوك"
+
+#~ msgid "{[ plural(imported) ]}"
+#~ msgstr "{[ plural(imported) ]}"
+
+#~ msgid "No friends imported (out of {{total}})"
+#~ msgstr "لم يتم استيراد أي صديق من ({{total}})"
+
+#~ msgid "One friend imported (out of {{total}})"
+#~ msgstr "تم استيراد صديق واحد (من {{total}})"
+
+#~ msgctxt "facebook-import-msg[two]"
+#~ msgid "{{imported}}/{{total}} friends imported"
+#~ msgstr "تم استيراد {{imported}}/{{total}} أصدقاء"
+
+#~ msgctxt "facebook-import-msg[few]"
+#~ msgid "{{imported}}/{{total}} friends imported"
+#~ msgstr "تم استيراد {{imported}}/{{total}} أصدقاء"
+
+#~ msgctxt "facebook-import-msg[many]"
+#~ msgid "{{imported}}/{{total}} friends imported"
+#~ msgstr "تم استيراد {{imported}}/{{total}} أصدقاء"
+
+#~ msgctxt "facebook-import-msg[other]"
+#~ msgid "{{imported}}/{{total}} friends imported"
+#~ msgstr "تم استيراد {{imported}}/{{total}} أصدقاء"
+
+#~ msgid "Back"
+#~ msgstr "رجوع"
+
+#~ msgid "To import contacts insert or unlock your SIM card"
+#~ msgstr "لاستيراد جهات الاتصال ادخل او فك قفل بطاقة SIM"
+
+#~ msgid "To import contacts insert a memory card"
+#~ msgstr "لإستيراد جهات الإتصال أدخل بطاقة الذاكرة"
+
+#~ msgid ""
+#~ "To import Facebook friends or contacts connect to Wi-Fi or data network"
+#~ msgstr ""
+#~ "للقيام باستيراد أصدقائك على فيسبوك أو جهات اتصال اربط الجهاز بشبكة واي "
+#~ "فاي أو أي شبكة بيانات"
+
+#~ msgctxt "memoryCard"
+#~ msgid "Memory card"
+#~ msgstr "بطاقة الذاكرة"
+
+#, fuzzy
+#~ msgid "{{ plural(exported) }}"
+#~ msgstr "{[ plural(imported) ]}"
+
+#, fuzzy
+#~ msgctxt "contactsExported[two]"
+#~ msgid "{{exported}}/{{total}} friends exported"
+#~ msgstr "تم استيراد {{imported}}/{{total}} أصدقاء"
+
+#, fuzzy
+#~ msgctxt "contactsExported[few]"
+#~ msgid "{{exported}}/{{total}} friends exported"
+#~ msgstr "تم استيراد {{imported}}/{{total}} أصدقاء"
+
+#, fuzzy
+#~ msgctxt "contactsExported[many]"
+#~ msgid "{{exported}}/{{total}} friends exported"
+#~ msgstr "تم استيراد {{imported}}/{{total}} أصدقاء"
+
+#, fuzzy
+#~ msgctxt "contactsExported[other]"
+#~ msgid "{{exported}}/{{total}} friends exported"
+#~ msgstr "تم استيراد {{imported}}/{{total}} أصدقاء"
+
+#~ msgid "No phones"
+#~ msgstr "لا يوجد هاتف"
+
+#~ msgid "No email"
+#~ msgstr "لا يوجد بريد الكتروني"
+
+#~ msgctxt "sdContacts-imported3"
+#~ msgid "{[ plural(n) ]}"
+#~ msgstr "{[ plural(n) ]}"
+
+#~ msgctxt "sdContacts-imported3[one]"
+#~ msgid "Imported one contact"
+#~ msgstr "تم استيراد اسم واحد"
+
+#~ msgctxt "sdContacts-imported3[two]"
+#~ msgid "Imported {{n}} contacts"
+#~ msgstr "تم إستيراد {{n}} أسماء"
+
+#~ msgctxt "sdContacts-imported3[few]"
+#~ msgid "Imported {{n}} contacts"
+#~ msgstr "تم إستيراد {{n}} أسماء"
+
+#~ msgctxt "sdContacts-imported3[many]"
+#~ msgid "Imported {{n}} contacts"
+#~ msgstr "تم إستيراد {{n}} أسماء"
+
+#~ msgctxt "sdContacts-imported3[other]"
+#~ msgid "Imported {{n}} contacts"
+#~ msgstr "تم إستيراد {{n}} أسماء"
+
+#, fuzzy
+#~ msgid "SD card"
+#~ msgstr "بطاقة SIM"

@@ -1,0 +1,216 @@
+#. extracted from ./shared/import_contacts/import_contacts.properties
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2014-06-11 17:31+0100\n"
+"PO-Revision-Date: 2014-06-22 21:26+0000\n"
+"Last-Translator: Ahmed <nefzaoui.ahmed@hotmail.com>\n"
+"Language-Team: none\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n>=3 && "
+"n<=10 ? 3 : n>=11 && n<=99 ? 4 : 5;\n"
+"X-Generator: Translate Toolkit 1.12.0-alpha1\n"
+"X-Accelerator-Marker: &\n"
+"X-Merge-On: location\n"
+"X-POOTLE-MTIME: 1403472384.000000\n"
+
+#: back
+msgid "Back"
+msgstr "للخلف"
+
+#: noSimMsg
+msgid "To import contacts insert or unlock your SIM card"
+msgstr "لإدخال جهات الإتصال أدخل او إفتح بطاقة SIM"
+
+#: noMemoryCardMsg
+msgid "To import contacts insert a memory card"
+msgstr "لإدخال جهات الإتصال أدخل بطاقة الذاكرة"
+
+#: importMemoryCard
+msgid "Memory card"
+msgstr "بطاقة الذاكرة"
+
+#: noConnection11
+msgid "To import Facebook friends or contacts connect to Wi-Fi or data network"
+msgstr ""
+"لإدخال أصدقاء الفيسبوك او جهات الإتصال إتصل بالشبكة عن طريق WIFI أو حزم "
+"بيانات الشبكة"
+
+#. # SIM import
+#: simContacts-import
+msgid "Import SIM contacts"
+msgstr "استيراد جهات الاتصال من ال SIM"
+
+#: simContacts-importing
+msgid "Importing SIM contacts…"
+msgstr "جارِ استيراد جهات الاتصال من ال SIM ..."
+
+#: simContacts-reading
+msgid "Reading from SIM card…"
+msgstr "جارِ القراءة من ال SIM ..."
+
+#: simContacts-error
+msgid "Could not import contacts from SIM"
+msgstr "لا يمكن استيراد جهات الاتصال من ال SIM .. "
+
+#: simContacts-imported3
+msgctxt "simContacts-imported3"
+msgid "{[ plural(n) ]}"
+msgstr "{[ plural(n) ]}"
+
+#: simContacts-imported3[zero]
+msgid "No contacts detected on SIM to import"
+msgstr "لم يتم العثور على جهات اتصال عل ال SIM ليتم استيرادها .. "
+
+#: simContacts-imported3[one]
+msgctxt "simContacts-imported3[one]"
+msgid "Imported one contact"
+msgstr "تم استيراد جهة اتصال واحدة "
+
+#: simContacts-imported3[two]
+msgctxt "simContacts-imported3[two]"
+msgid "Imported {{n}} contacts"
+msgstr "تم استيراد جهتان اتصال"
+
+#: simContacts-imported3[few]
+msgctxt "simContacts-imported3[few]"
+msgid "Imported {{n}} contacts"
+msgstr "تم استيراد {{n}} جهات اتصال "
+
+#: simContacts-imported3[many]
+msgctxt "simContacts-imported3[many]"
+msgid "Imported {{n}} contacts"
+msgstr "تم استيراد {{n}} جهة اتصال "
+
+#: simContacts-imported3[other]
+msgctxt "simContacts-imported3[other]"
+msgid "Imported {{n}} contacts"
+msgstr "تم استيراد {{n}} جهة اتصال "
+
+#. # SD Card import
+#: memoryCardContacts-import
+msgid "Import contacts from memory card"
+msgstr "استورد جهات الاتصال من بطاقة الذاكرة"
+
+#: memoryCardContacts-importing
+msgid "Importing contacts from memory card…"
+msgstr "جارِ استيراد جهات الاتصال من بطاقة الذاكرة..."
+
+#: memoryCardContacts-reading
+msgid "Reading from memory card…"
+msgstr "يتم القراءة من بطاقة الذاكرة..."
+
+#: memoryCardContacts-error
+msgid "Could not import contacts from memory card"
+msgstr "لم يتم استيراد أي جهة اتصال من بطاقة الذاكرة"
+
+#: memoryCardContacts-imported3
+msgctxt "memoryCardContacts-imported3"
+msgid "{[ plural(n) ]}"
+msgstr "{[ plural(n) ]}"
+
+#: memoryCardContacts-imported3[zero]
+msgid "No contacts detected on memory card to import"
+msgstr "لم يتم العثور على أي جهة اتصال على بطاقة الذاكرة للاستيراد"
+
+#: memoryCardContacts-imported3[one]
+msgctxt "memoryCardContacts-imported3[one]"
+msgid "Imported one contact"
+msgstr "تم استيراد جهة اتصال واحدة"
+
+#: memoryCardContacts-imported3[two]
+msgctxt "memoryCardContacts-imported3[two]"
+msgid "Imported {{n}} contacts"
+msgstr "تم استيراد جهتان اتصال"
+
+#: memoryCardContacts-imported3[few]
+msgctxt "memoryCardContacts-imported3[few]"
+msgid "Imported {{n}} contacts"
+msgstr "تم استيراد {{n}} جهات اتصال "
+
+#: memoryCardContacts-imported3[many]
+msgctxt "memoryCardContacts-imported3[many]"
+msgid "Imported {{n}} contacts"
+msgstr "تم إستيراد {{n}} جهات إتصال"
+
+#: memoryCardContacts-imported3[other]
+msgctxt "memoryCardContacts-imported3[other]"
+msgid "Imported {{n}} contacts"
+msgstr "تم إستيراد {{n}} جهة إتصال"
+
+#: genericProgress
+msgid "{{current}}/{{total}}"
+msgstr "{{current}}/{{total}}"
+
+#. # Facebook import
+#: facebook
+msgid "Facebook"
+msgstr "‏فيسبوك "
+
+#: facebook-import-msg
+msgid "{[ plural(imported) ]}"
+msgstr "{[ plural(imported) ]}"
+
+#: facebook-import-msg[zero]
+msgid "No friends imported (out of {{total}})"
+msgstr "لم يتم استيراد أي صديق من {{total}}"
+
+#: facebook-import-msg[one]
+msgid "One friend imported (out of {{total}})"
+msgstr "تم استيراد صديق واحد من {{total}}"
+
+#: facebook-import-msg[two]
+msgctxt "facebook-import-msg[two]"
+msgid "{{imported}}/{{total}} friends imported"
+msgstr "تم إستيراد جهتا إتصال"
+
+#: facebook-import-msg[few]
+msgctxt "facebook-import-msg[few]"
+msgid "{{imported}}/{{total}} friends imported"
+msgstr "تم إستيراد {{imported}}/{{total}} جهات إتصال"
+
+#: facebook-import-msg[many]
+msgctxt "facebook-import-msg[many]"
+msgid "{{imported}}/{{total}} friends imported"
+msgstr "تم إستيراد {{imported}}/{{total}} جهة إتصال"
+
+#: facebook-import-msg[other]
+msgctxt "facebook-import-msg[other]"
+msgid "{{imported}}/{{total}} friends imported"
+msgstr "{{imported}}/{{total}} عدد الاصدقاء الذين تم استرادهم "
+
+#: contactsMerged
+msgid "{[ plural(numDups) ]}"
+msgstr "{[ plural(numDups) ]}"
+
+#: contactsMerged[zero]
+msgid "No duplicated contacts merged"
+msgstr "لم يتم دمج أي جهة إتصال مكررة"
+
+#: contactsMerged[one]
+msgid "One duplicated contact merged"
+msgstr "تم دمج جهة إتصال مكررة واحدة"
+
+#: contactsMerged[two]
+msgctxt "contactsMerged[two]"
+msgid "{{numDups}} contacts merged"
+msgstr "تم دمج جهتا إتصال"
+
+#: contactsMerged[few]
+msgctxt "contactsMerged[few]"
+msgid "{{numDups}} contacts merged"
+msgstr "تم دمج {{numDups}} جهات إتصال"
+
+#: contactsMerged[many]
+msgctxt "contactsMerged[many]"
+msgid "{{numDups}} contacts merged"
+msgstr "تم دمج {{numDups}} جهة إتصال"
+
+#: contactsMerged[other]
+msgctxt "contactsMerged[other]"
+msgid "{{numDups}} contacts merged"
+msgstr "تم دمج {{numDups}} جهة إتصال"

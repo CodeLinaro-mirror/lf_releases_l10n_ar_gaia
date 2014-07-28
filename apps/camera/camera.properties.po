@@ -1,0 +1,255 @@
+#. extracted from ./apps/camera/camera.properties
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2014-05-19 10:49+0100\n"
+"PO-Revision-Date: 2014-06-02 09:03+0000\n"
+"Last-Translator: Rami <rami@vrami.net>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n>=3 && "
+"n<=10 ? 3 : n>=11 && n<=99 ? 4 : 5;\n"
+"X-Generator: Translate Toolkit 1.12.0-alpha1\n"
+"X-Accelerator-Marker: &\n"
+"X-Merge-On: location\n"
+"X-POOTLE-MTIME: 1401699780.000000\n"
+
+#: nospace2-title
+msgid "Not enough space on memory card"
+msgstr "لا توجد مساحة كافية على بطاقة الذاكرة"
+
+#: nospace2-text
+msgid "Try freeing up space by deleting media."
+msgstr "حرِّر مساحة بحذف ملفات."
+
+#: error-saving-title
+msgid "Picture not saved"
+msgstr "لم يتم حفظ الصورة"
+
+#: error-saving-text
+msgid "An error prevented Camera from saving the picture."
+msgstr "حدث خطأ منع الكاميرا من حفظ الصورة."
+
+#: error-recording-title
+msgid "Video not recorded"
+msgstr "لم يتم تصوير الفيديو"
+
+#: error-recording-text
+msgid "An error prevented Camera from recording the video."
+msgstr "هنالك خطأ منع الكاميرا من تصوير الفيديو"
+
+#: nocard2-title
+msgid "No memory card found"
+msgstr "لم يتم العثور على بطاقة الذاكرة"
+
+#: nocard3-text
+msgid "Insert a memory card to take pictures."
+msgstr "أدخل بطاقة الذاكرة لأخذ صور."
+
+#: pluggedin2-title
+msgid "Camera can not be used while phone is plugged in"
+msgstr "لا يمكن استخدام الكاميرا والجوَّال موصول."
+
+#: pluggedin2-text
+msgid "Unplug the phone to capture photos and videos"
+msgstr "قم بفصل الهاتف لإلتقاط صورة أو فيديو"
+
+#: storage-size-limit-reached
+msgid "You have run out of media storage space."
+msgstr "لقد نفذت مساحة تخزين الوسائط."
+
+#: activity-size-limit-reached
+msgid "You have reached the maximum file size for this attachment."
+msgstr "لقد وصلت إلى الحجم الأقصى للملف المرفق."
+
+#: retake-button
+msgid "Retake"
+msgstr "إعادة إلتقاط"
+
+#: select-button
+msgid "Select"
+msgstr "إختر"
+
+#: close-button
+msgid "Close"
+msgstr "أغلق"
+
+#: delete-photo?
+msgid "Delete photo?"
+msgstr "حذف الصورة ؟"
+
+#: delete-video?
+msgid "Delete video?"
+msgstr "حذف الفيديو؟"
+
+#: cancel
+msgid "Cancel"
+msgstr "إلغاء"
+
+#: delete
+msgid "Delete"
+msgstr "حذف"
+
+#. # LOCALIZATION NOTE(mp): MP stands for mega-pixels
+#: mp
+msgid "MP"
+msgstr "ميجابكلس"
+
+#: camera-resolution
+msgid "Camera Resolution"
+msgstr "دقة الكاميرا"
+
+#. # LOCALIZATION NOTE (camera-resolution-header): if you leave the original
+#. # en-US value "{{camera-resolution}}" in the following string, the localization
+#. # will be automatically picked from the existing string with ID "camera-resolution".
+#. # If you need to adapt your localization to the reduced space available in
+#. # headers, you can use a shorter string here. The same comment is valid for
+#. # all -header strings using a {{variable}}.
+#: camera-resolution-header
+msgid "{{camera-resolution}}"
+msgstr "{{camera-resolution}}"
+
+#: video-resolution
+msgid "Video Resolution"
+msgstr "دقة الفيديو"
+
+#: video-resolution-header
+msgid "{{video-resolution}}"
+msgstr "{{video-resolution}}"
+
+#: scene-mode
+msgid "Scene Mode"
+msgstr "وضع المشهد"
+
+#: scene-mode-header
+msgid "{{scene-mode}}"
+msgstr "{{scene-mode}}"
+
+#: self-timer
+msgid "Self-Timer"
+msgstr "المؤقت الذاتي"
+
+#: self-timer-header
+msgid "{{self-timer}}"
+msgstr "{{self-timer}}"
+
+#: self-timer-off
+msgctxt "self-timer-off"
+msgid "Off"
+msgstr "متوقف"
+
+#: self-timer-2-seconds
+msgid "2 seconds"
+msgstr "ثانيتين"
+
+#: self-timer-5-seconds
+msgid "5 seconds"
+msgstr "5 ثواني"
+
+#: self-timer-10-seconds
+msgid "10 seconds"
+msgstr "10 ثواني"
+
+#: battery-shutdown-title
+msgid "Low Battery"
+msgstr "البطارية منخفضة"
+
+#: battery-shutdown-text
+msgid "The battery is too low to use the camera."
+msgstr "البطارية منخفضة جدا لاستعمال الكاميرا"
+
+#: battery-critical-text
+msgid "Critically low battery"
+msgstr "البطارية منخفضة جدا"
+
+#: battery-verylow-text
+msgid "10% battery remaining"
+msgstr "تبقى 10% من البطارية"
+
+#: battery-low-text
+msgid "15% battery remaining"
+msgstr "تبقى 15% من البطارية"
+
+#: hdr
+msgid "HDR"
+msgstr "HDR"
+
+#: hdr-header
+msgid "{{hdr}}"
+msgstr "{{hdr}}"
+
+#: hdr-on
+msgctxt "hdr-on"
+msgid "On"
+msgstr "فعّال"
+
+#: hdr-off
+msgctxt "hdr-off"
+msgid "Off"
+msgstr "غيرمفعّل"
+
+#: hdr-deactivated
+msgid "(HDR deactivated)"
+msgstr "(HDR غير مفعل)"
+
+#: grid
+msgid "Grid Lines"
+msgstr "خطوط الشبكة"
+
+#: grid-header
+msgid "{{grid}}"
+msgstr "{{grid}}"
+
+#: grid-on
+msgctxt "grid-on"
+msgid "On"
+msgstr "فعّال"
+
+#: grid-off
+msgctxt "grid-off"
+msgid "Off"
+msgstr "غيرمفعّل"
+
+#: flash
+msgid "Flash"
+msgstr "فلاش"
+
+#: flash-on
+msgctxt "flash-on"
+msgid "On"
+msgstr "فعّال"
+
+#: flash-off
+msgctxt "flash-off"
+msgid "Off"
+msgstr "غيرفعّال"
+
+#: flash-auto
+msgid "Auto"
+msgstr "تلقائي"
+
+#: flash-deactivated
+msgid "(Flash deactivated)"
+msgstr "(الفلاش غير مفعل)"
+
+#: options
+msgid "Options"
+msgstr "خيارات"
+
+#: open-gallery
+msgid "Open Gallery"
+msgstr "فتح معرض الصور"
+
+#: preview
+msgid "Preview"
+msgstr "معاينة"
+
+#~ msgid "Unplug the phone to view pictures."
+#~ msgstr "إفصل الجوَّال لعرض الصور."
+
+#~ msgid "You have run out of space on your SD card."
+#~ msgstr "لا توجد مساحة كافية على بطاقة الذاكرة"

@@ -1,0 +1,997 @@
+#. extracted from ./apps/sms/sms.properties
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2014-06-05 20:44+0100\n"
+"PO-Revision-Date: 2014-06-20 09:33+0000\n"
+"Last-Translator: Ahmed <nefzaoui.ahmed@hotmail.com>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n>=3 && "
+"n<=10 ? 3 : n>=11 && n<=99 ? 4 : 5;\n"
+"X-Generator: Translate Toolkit 1.12.0-alpha1\n"
+"X-Accelerator-Marker: &\n"
+"X-Merge-On: location\n"
+"X-POOTLE-MTIME: 1403256831.000000\n"
+
+#. # Headers
+#: messages
+msgid "Messages"
+msgstr "الرسائل"
+
+#: deleteMessages-title
+msgid "Delete messages"
+msgstr "احذف الرسائل"
+
+#. # Contact title
+#: thread-header-text
+msgctxt "thread-header-text"
+msgid "{[ plural(n) ]}"
+msgstr "{[ plural(n) ]}"
+
+#: thread-header-text[zero]
+msgid "{{name}}"
+msgstr "{{name}}"
+
+#: thread-header-text[one]
+msgctxt "thread-header-text[one]"
+msgid "{{name}} (+{{n}})"
+msgstr "{{name}} (+{{n}})"
+
+#: thread-header-text[two]
+msgctxt "thread-header-text[two]"
+msgid "{{name}} (+{{n}})"
+msgstr "{{name}} (+{{n}})"
+
+#: thread-header-text[few]
+msgctxt "thread-header-text[few]"
+msgid "{{name}} (+{{n}})"
+msgstr "{{name}} (+{{n}})"
+
+#: thread-header-text[many]
+msgctxt "thread-header-text[many]"
+msgid "{{name}} (+{{n}})"
+msgstr "{{name}} (+{{n}})"
+
+#: thread-header-text[other]
+msgctxt "thread-header-text[other]"
+msgid "{{name}} (+{{n}})"
+msgstr "{{name}} (+{{n}})"
+
+#. # Edit Mode
+#: edit
+msgctxt "edit"
+msgid "Edit"
+msgstr "تحرير"
+
+#: back
+msgid "Back"
+msgstr "رجوع"
+
+#: cancel
+msgid "Cancel"
+msgstr "ألغِ"
+
+#: undo
+msgid "Undo"
+msgstr "تراجع"
+
+#: done
+msgid "Done"
+msgstr "تم"
+
+#: delete
+msgid "Delete"
+msgstr "احذف"
+
+#: deleting-messages
+msgid "Deleting…"
+msgstr "جارِ الحذف..."
+
+#: select-all
+msgid "Select all"
+msgstr "إختر الكل"
+
+#: deselect-all
+msgid "Deselect all"
+msgstr "إلغاء إختيار الكل"
+
+#: selected
+msgctxt "selected"
+msgid "{[ plural(n) ]}"
+msgstr "{[ plural(n) ]}"
+
+#: selected[zero]
+msgid "none selected"
+msgstr "لا يوجد اختيار"
+
+#: selected[one]
+msgctxt "selected[one]"
+msgid "{{n}} selected"
+msgstr "{{n}} مُختارة"
+
+#: selected[two]
+msgctxt "selected[two]"
+msgid "{{n}} selected"
+msgstr "{{n}} مُختارة"
+
+#: selected[few]
+msgctxt "selected[few]"
+msgid "{{n}} selected"
+msgstr "{{n}} مُختارة"
+
+#: selected[many]
+msgctxt "selected[many]"
+msgid "{{n}} selected"
+msgstr "{{n}} مُختارة"
+
+#: selected[other]
+msgctxt "selected[other]"
+msgid "{{n}} selected"
+msgstr "{{n}} مُختارة"
+
+#. # Options menu
+#: deleteMessages-label
+msgid "Delete Messages"
+msgstr "احذف الرسائل"
+
+#: settings
+msgid "Settings"
+msgstr "الإعدادات"
+
+#: add-subject
+msgid "Add subject"
+msgstr "أضف موضوع"
+
+#: remove-subject
+msgid "Remove subject"
+msgstr "احذف الموضوع"
+
+#. # New Message
+#: to
+msgid "To:"
+msgstr "إلى:"
+
+#: send
+msgid "Send"
+msgstr "إرسال"
+
+#: new
+msgid "New"
+msgstr "جديد"
+
+#: message
+msgctxt "message"
+msgid "Message"
+msgstr "رسالة"
+
+#: messagesInput_placeholder
+msgctxt "messagesInput_placeholder"
+msgid "Message"
+msgstr "رسالة"
+
+#: messagesSubjectInput_placeholder
+msgid "Subject"
+msgstr "الموضوع"
+
+#: converted-to-mms
+msgid "Converting to multimedia message."
+msgstr "حول إلى رسالة وسائط متعددة."
+
+#: converted-to-sms
+msgid "Converting to text message."
+msgstr "تحويل إلى رسالة نصية."
+
+#: messages-max-length-text
+msgid "You’ve reached the maximum length."
+msgstr "لقد وصلت الى الحد المسموح به في عدد أحرف الرسالة القصيرة."
+
+#: messages-max-subject-length-text
+msgid "Maximum length of subject reached."
+msgstr "لقد بلغت الحد الأقصى في عدد أحرف الموضوع."
+
+#: message-exceeded-max-length
+msgid ""
+"You’ve exceeded the maximum size. Remove attachments or shorten the message "
+"to send it."
+msgstr ""
+"لقد تجاوزت الحد الأقصى لعدد الأحرف. الرجاء  إزالة أحرف او رموز خاصة أو تقصير "
+"الرسالة لإرسالها."
+
+#: newMessage
+msgid "New message"
+msgstr "رسالة جديدة"
+
+#: sendMessage
+msgid "Send message"
+msgstr "إرسال رسالة"
+
+#: no-recipient
+msgid "(No recipient)"
+msgstr "(لا يوجد مستلم)"
+
+#: recipient
+msgctxt "recipient"
+msgid "{[ plural(n) ]}"
+msgstr "{[ plural(n) ]}"
+
+#: recipient[one]
+msgid "{{n}} recipient"
+msgstr "مستلم واحد"
+
+#: recipient[two]
+msgctxt "recipient[two]"
+msgid "{{n}} recipients"
+msgstr "مستلِمان"
+
+#: recipient[few]
+msgctxt "recipient[few]"
+msgid "{{n}} recipients"
+msgstr "{{n}} مستلمين"
+
+#: recipient[many]
+msgctxt "recipient[many]"
+msgid "{{n}} recipients"
+msgstr "{{n}} مستلم"
+
+#: recipient[other]
+msgctxt "recipient[other]"
+msgid "{{n}} recipients"
+msgstr "{{n}} مستلم"
+
+#: attachmentSize
+msgid "{{n}} KB"
+msgstr "{{n}} كيلو بايت"
+
+#: attachmentSizeMB
+msgid "{{n}} MB"
+msgstr "{{n}} ميغابايت"
+
+#: attachmentOpenError
+msgid "There is no application available to open this file type."
+msgstr "لا يوجد أي تطبيق متوفر لفتح هذا النوع من الملفات."
+
+#. # Dialog to disambiguate in a new message
+#: remove
+msgid "Remove"
+msgstr "إزالة"
+
+#. # Group participants
+#: participant
+msgctxt "participant"
+msgid "{[ plural(n) ]}"
+msgstr "{[ plural(n) ]}"
+
+#: participant[one]
+msgid "{{n}} participant"
+msgstr "مشارك واحد"
+
+#: participant[two]
+msgctxt "participant[two]"
+msgid "{{n}} participants"
+msgstr "مشاركان"
+
+#: participant[few]
+msgctxt "participant[few]"
+msgid "{{n}} participants"
+msgstr "{{n}} المشاركين"
+
+#: participant[many]
+msgctxt "participant[many]"
+msgid "{{n}} participants"
+msgstr "{{n}} مشارك"
+
+#: participant[other]
+msgctxt "participant[other]"
+msgid "{{n}} participants"
+msgstr "{{n}} مشارك"
+
+#. # Message report
+#: message-report
+msgid "Message report"
+msgstr "تقرير الرسالة"
+
+#: message-type-sms
+msgid "Text Message (SMS)"
+msgstr "رسالة نصية (SMS)"
+
+#: message-type-mms
+msgid "Multimedia Message (MMS)"
+msgstr "رسالة وسائط متعددة"
+
+#: sms-report-description
+msgid "Your Text Message (SMS), was sent on {{datetime}}"
+msgstr "رسالتك القصيرة (SMS), قد أرسلت في {{datetime}}"
+
+#: mms-report-description
+msgid ""
+"Your Multimedia Message (MMS), subject {{subject}}, was sent on {{datetime}}"
+msgstr ""
+"رسالتك الوسائط المتعددة (MMS), موضوع {{subject}}, أرسلت في {{datetime}}"
+
+#: mms-no-subject-report-description
+msgid "Your Multimedia Message (MMS), was sent on {{datetime}}"
+msgstr "رسالتك المتعددة الوسائط (MMS), قد أرسلت في {{datetime}}"
+
+#: message-status
+msgid "Status:"
+msgstr "الحالة:"
+
+#: message-status-sent
+msgid "sent"
+msgstr "أَرسِل"
+
+#: message-status-received
+msgid "received"
+msgstr "مستلمة"
+
+#: message-status-sending
+msgid "sending"
+msgstr "جارِ الإرسال"
+
+#: message-status-error
+msgid "error"
+msgstr "خطأ"
+
+#: message-status-not-downloaded
+msgid "not downloaded"
+msgstr "لم تُنزّل"
+
+#: message-delivered
+msgid "Delivered:"
+msgstr "سُـلـّمت:"
+
+#: message-read-title
+msgid "Read:"
+msgstr "قرأت:"
+
+#: message-requested
+msgid "Requested"
+msgstr "تم الطلب"
+
+#: message-size-was
+msgid "Message size:"
+msgstr "حجم الرسالة:"
+
+#: report-dateTimeFormat
+msgid "%e %B %Y, {{shortTimeFormat}}"
+msgstr "%e %B %Y, {{shortTimeFormat}}"
+
+#: report-recipients
+msgid "Recipients:"
+msgstr "المستلِمين"
+
+#: report-from
+msgid "From:"
+msgstr "من:"
+
+#: message-sent
+msgid "Sent:"
+msgstr "أرسلت:"
+
+#: message-received
+msgid "Received:"
+msgstr "مستلمة:"
+
+#: message-via
+msgid "Via:"
+msgstr "بواسطة:"
+
+#. # Search functionality
+#: search
+msgid "Search"
+msgstr "بحث"
+
+#: unknown-contact
+msgid "Unknown"
+msgstr "غير معروف"
+
+#. # LOCALIZATION NOTE(thread-separator): used to separate type/carrier from
+#. # the number itself. It should be consistent with the characters used in
+#. # "thread- header", \u20 is a blank space (\u20|\u20 is equivalent to " | ").
+#: thread-separator
+msgid " | "
+msgstr " | "
+
+#. # LOCALIZATION NOTE(carrier-separator): used to separate carrier's name from
+#. # the number itself. \u20 is a blank space. Resulting example for en-US:
+#. # "Verizon, +123456789".
+#: carrier-separator
+msgid ", "
+msgstr ", "
+
+#. # Modal Dialogs
+#: replace-draft
+msgid "Replace existing Draft"
+msgstr "إستبدل المسودة الموجودة"
+
+#: save-as-draft
+msgid "Save as Draft"
+msgstr "احفظ في المسودة"
+
+#: discard-message
+msgctxt "discard-message"
+msgid "Discard"
+msgstr "تجاهل"
+
+#: discard-sms
+msgid "Are you sure you want to discard this message?"
+msgstr "هل انت متأكد من أنك تريد حذف الرسالة؟"
+
+#: discard-new-message
+msgid "Discard the message you’re composing and open the new message?"
+msgstr "تجاهل الرسالة التي انشأت و إفتح رسالة جديدة ؟"
+
+#: resend-confirmation
+msgid "The message could not be sent. Try again?"
+msgstr "لم يتم إرسال الرسالة. حاول مرة أخرى؟"
+
+#: resend-message
+msgid "Resend this message"
+msgstr "إعادة إرسال الرسالة"
+
+#: deleteMessages-confirmation
+msgid "Delete selected messages?"
+msgstr "حذف الرسائل المختارة؟"
+
+#: deleteThreads-confirmation2
+msgid "Delete selected message threads?"
+msgstr "حذف الرسالة المختارة؟"
+
+#: new-message-notice-text
+msgid "New message from"
+msgstr "رسالة جديدة من"
+
+#: new-message-notice-a-text
+msgid "Read it"
+msgstr "اقرأها"
+
+#: noMessages-title
+msgid "No messages"
+msgstr "لا توجد رسائل"
+
+#: noMessages-text
+msgid "Start communicating now"
+msgstr "بدء التواصل الآن"
+
+#: sendDefaultErrorTitle
+msgid "Message not sent"
+msgstr "لم تُرسل الرسالة."
+
+#: sendDefaultErrorBody
+msgid "There was a problem sending the message. Please try again."
+msgstr "هنالك مشكلة بإرسال الرسالة.الرجاء المحاولة مره اخرى"
+
+#: sendDefaultErrorBtnOk
+msgctxt "sendDefaultErrorBtnOk"
+msgid "OK"
+msgstr "موافق"
+
+#: sendMissingSimCardTitle
+msgid "Missing SIM card"
+msgstr "لا توجد بطاقة SIM"
+
+#: sendMissingSimCardBody
+msgid "Insert a valid SIM card to continue."
+msgstr "أدخل بطاقة SIM صحيحة للإستمرار"
+
+#: sendMissingSimCardBtnOk
+msgctxt "sendMissingSimCardBtnOk"
+msgid "OK"
+msgstr "موافق"
+
+#: sendFlightModeTitle
+msgid "Airplane mode activated"
+msgstr "وضع الطيران مفعّل"
+
+#: sendFlightModeBody
+msgid "Turn off airplane mode to send messages."
+msgstr "أغلق وضع الطيران لإرسال الرسالة"
+
+#: sendFlightModeBtnOk
+msgctxt "sendFlightModeBtnOk"
+msgid "OK"
+msgstr "موافق"
+
+#: fdnBlocked2Title
+msgid "FDN active"
+msgstr "FDN مفعّل"
+
+#. #LOCALIZATION NOTE (fdnBlocked2Body): the English translation does not need the
+#. # actual number of phone numbers. If your translation needs it, you can still add it
+#. # using the parameter {{ n }}. Also take into account that you could add HTML so be
+#. # careful with the content, it may affect to the whole app.
+#: fdnBlocked2Body.innerHTML
+msgctxt "fdnBlocked2Body.innerHTML"
+msgid "{[ plural(n) ]}"
+msgstr "{[ plural(n) ]}"
+
+#: fdnBlocked2Body.innerHTML[one]
+msgid ""
+"FDN (Fixed Dialing Numbers) is activated. Make sure the SMS center and the "
+"following recipient are in your FDN list:<br />{{ numbers }}"
+msgstr ""
+"FDN (  أرقام الاتصال الثابتة ) فعالة . تأكد أن مركز ال SMS و المستلم التالي "
+"موجود في قائمة ال FDN الخاصة بك :<br />{{ numbers }}"
+
+#: fdnBlocked2Body.innerHTML[two]
+msgctxt "fdnBlocked2Body.innerHTML[two]"
+msgid ""
+"FDN (Fixed Dialing Numbers) is activated. Make sure the SMS center and the "
+"following recipients are in your FDN list:<br />{{ numbers }}"
+msgstr ""
+"تم تفعيلFDN ( أرقام الاتصال الثابتة ) . تأكد من أن مركز الرسائل القصيرة "
+"والمستلمين التاليين في قائمة أرقام الاتصال الثابتة الخاصة بك : <br /> "
+"{{ numbers }}"
+
+#: fdnBlocked2Body.innerHTML[few]
+msgctxt "fdnBlocked2Body.innerHTML[few]"
+msgid ""
+"FDN (Fixed Dialing Numbers) is activated. Make sure the SMS center and the "
+"following recipients are in your FDN list:<br />{{ numbers }}"
+msgstr ""
+"FDN ( أرقام الاتصال الثابتة) مفعلة . تأكد كم أن مركز SMS والمستلمين التاليين "
+"في قائمة الأرقام الخاصة بك: <br />{{ numbers }}"
+
+#: fdnBlocked2Body.innerHTML[many]
+msgctxt "fdnBlocked2Body.innerHTML[many]"
+msgid ""
+"FDN (Fixed Dialing Numbers) is activated. Make sure the SMS center and the "
+"following recipients are in your FDN list:<br />{{ numbers }}"
+msgstr ""
+"FDN ( أرقام الاتصال الخاصة بك ) مفعّلة . تأكد من أن مركز SMS و المستلمون "
+"التاليون متوفرون في قائمة الاتصال الخاصة بك : <br />{{ numbers }}"
+
+#: fdnBlocked2Body.innerHTML[other]
+msgctxt "fdnBlocked2Body.innerHTML[other]"
+msgid ""
+"FDN (Fixed Dialing Numbers) is activated. Make sure the SMS center and the "
+"following recipients are in your FDN list:<br />{{ numbers }}"
+msgstr ""
+"FDNتم تفعيل ( أرقام الاتصال الثابة ) . تأكد من أن مركز SMS و المستقبلين "
+"التاليين متوفرون في قائمة الأرقام الثابتة : <br />{{ numbers }}"
+
+#: fdnBlocked2BtnOk
+msgctxt "fdnBlocked2BtnOk"
+msgid "OK"
+msgstr "موافق"
+
+#: nonActiveSimTitle
+msgid "Switch data connection"
+msgstr "تبديل إتصال البيانات"
+
+#: nonActiveSimBody
+msgid ""
+"Switch the data connection to {{ nonactive }} to retrieve the MMS. The "
+"current data transfer on {{ active }} will be suspended. Continue anyway?"
+msgstr ""
+"حوِّل اتصال بالبيانات إلى {{ nonactive }} لاستلام ال MMS. سيتم ايقاف اتصال "
+"البيانات {{ active }} مؤقتا. هل تريد الاستمرار؟"
+
+#: nonActiveSimBtnOk
+msgid "Later"
+msgstr "لاحقا"
+
+#: nonActiveSimConfirm
+msgctxt "nonActiveSimConfirm"
+msgid "OK"
+msgstr "موافق"
+
+#. # no need to retranslate title and buttons if not necessary
+#: nonActiveSimToSendTitle
+msgid "{{nonActiveSimTitle}}"
+msgstr "{{nonActiveSimTitle}}"
+
+#: nonActiveSimToSendBody
+msgid ""
+"Switch the data connection to {{ nonactive }} to send the MMS. The current "
+"data transfer on {{ active }} will be suspended. Continue anyway?"
+msgstr ""
+"حوِّل اتصال بالبيانات إلى {{ nonactive }} لاستلام ال MMS. سيتم ايقاف اتصال "
+"البيانات {{ active }} مؤقتا. هل تريد الاستمرار؟"
+
+#: nonActiveSimToSendBtnOk
+msgid "{{nonActiveSimBtnOk}}"
+msgstr "{{nonActiveSimBtnOk}}"
+
+#: nonActiveSimToSendConfirm
+msgid "{{nonActiveSimConfirm}}"
+msgstr "{{nonActiveSimConfirm}}"
+
+#: sendNoSignalErrorTitle
+msgid "No network coverage"
+msgstr "لا يوجد تغطية للشبكة"
+
+#: sendNoSignalErrorBody
+msgid "Make sure you have a mobile signal and try again."
+msgstr "تأكد أن لديك إشارة بالجوّال وحاول مرة أخرى."
+
+#: sendNoSignalErrorBtnOk
+msgctxt "sendNoSignalErrorBtnOk"
+msgid "OK"
+msgstr "موافق"
+
+#: sendNotFoundErrorTitle
+msgid "Message not found"
+msgstr "لم يتم العثور على الرسالة"
+
+#: sendNotFoundErrorBody
+msgid "The message you’re looking for is no longer available."
+msgstr "الرسالة التي كنت تبحث عنه غير موجودة."
+
+#: sendNotFoundErrorBtnOk
+msgctxt "sendNotFoundErrorBtnOk"
+msgid "OK"
+msgstr "موافق"
+
+#: sendInvalidAddressErrorTitle
+msgid "Invalid number"
+msgstr "رقم غير صحيح"
+
+#: sendInvalidAddressErrorBody
+msgid "Make sure the mobile number you’re sending to is valid."
+msgstr "تأكد من الرقم الذي ترسل إليه صحيح."
+
+#: sendInvalidAddressErrorBtnOk
+msgctxt "sendInvalidAddressErrorBtnOk"
+msgid "OK"
+msgstr "موافق"
+
+#: deleted-sms
+msgid "This message has already been deleted."
+msgstr "تم حذف هذه الرسالة مسبقا"
+
+#: view-attachment-image
+msgctxt "view-attachment-image"
+msgid "View"
+msgstr "اعرض"
+
+#: view-attachment-audio
+msgid "Listen"
+msgstr "استمع"
+
+#: view-attachment-video
+msgctxt "view-attachment-video"
+msgid "View"
+msgstr "اعرض"
+
+#: view-attachment-other
+msgctxt "view-attachment-other"
+msgid "View"
+msgstr "اعرض"
+
+#: remove-attachment-image
+msgid "Remove image"
+msgstr "احذف الصورة"
+
+#: remove-attachment-audio
+msgid "Remove audio"
+msgstr "احذف مقطع الصوت"
+
+#: remove-attachment-video
+msgid "Remove video"
+msgstr "احذف مقطع الفيديو"
+
+#: remove-attachment-other
+msgid "Remove attachment"
+msgstr "أزِل المرفق"
+
+#: replace-attachment-image
+msgid "Replace image"
+msgstr "إستبدل الصورة"
+
+#: replace-attachment-audio
+msgid "Replace audio"
+msgstr "إستبدل مقطع الصوت"
+
+#: replace-attachment-video
+msgid "Replace video"
+msgstr "استبدل مقطع الفيديو"
+
+#: replace-attachment-other
+msgid "Replace attachment"
+msgstr "إستبدل المرفق"
+
+#: unsent-message-title
+msgid "Unsent Message"
+msgstr "رسالة غير مرسلة"
+
+#: unsent-message-description
+msgid ""
+"Your previous message was not sent. Do you want to edit the unsent message "
+"or discard it and continue?"
+msgstr ""
+"لم يتم إرسال الرسالة السابقة الخاصة بك. هل تريد تحرير الرسالة الغير مرسلة أو "
+"تجاهل ذلك والاستمرار؟"
+
+#: unsent-message-option-edit
+msgctxt "unsent-message-option-edit"
+msgid "Edit"
+msgstr "حرّر"
+
+#: unsent-message-option-discard
+msgctxt "unsent-message-option-discard"
+msgid "Discard"
+msgstr "تجاهل"
+
+#: message-options
+msgid "Message options"
+msgstr "خيارات الرسائل"
+
+#: forward
+msgid "Forward"
+msgstr "التالي"
+
+#: view-message-report
+msgid "View message report"
+msgstr "عرض تقرير الرسالة"
+
+#. # Labels for contact fields
+#: mobile
+msgid "Mobile"
+msgstr "الجوّال"
+
+#: home
+msgid "Home"
+msgstr "المنزل"
+
+#: work
+msgid "Work"
+msgstr "العمل"
+
+#: personal
+msgid "Personal"
+msgstr "الشخصي"
+
+#: faxHome
+msgid "Fax home"
+msgstr "فاكس المنزل"
+
+#: faxOffice
+msgid "Fax office"
+msgstr "فاكس المكتب"
+
+#: faxOther
+msgid "Fax other"
+msgstr "فاكس آخر"
+
+#: another
+msgid "Another"
+msgstr "آخر"
+
+#: other
+msgid "Other"
+msgstr "اخرى"
+
+#. # Date and time
+#: today
+msgid "today"
+msgstr "اليوم"
+
+#: yesterday
+msgid "yesterday"
+msgstr "الأمس"
+
+#: incorrectDate
+msgid "(incorrect date)"
+msgstr "(تاريخ غير صحيح)"
+
+#. #Phone Context Menu
+#: addToExistingContact
+msgid "Add to an existing contact"
+msgstr "أضف إلى جهة إتصال موجودة مسبقا"
+
+#: createNewContact
+msgid "Create new contact"
+msgstr "إنشاء جهة اتصال جديده"
+
+#: viewContact
+msgid "View contact"
+msgstr "عرض جهة الإتصال"
+
+#: call
+msgid "Call"
+msgstr "إتصال"
+
+#: sendEmail
+msgid "Send email"
+msgstr "أرسل بريد الكتروني"
+
+#. # MMS message
+#: mms-message
+msgid "MMS message"
+msgstr "رسالة وسائط متعددة"
+
+#: notDownloaded-title
+msgid "Message is not downloaded yet."
+msgstr "الرسالة غير محملة بعد"
+
+#. # LOCALIZATION NOTE (not-downloaded-attachment, expired-attachment):
+#. # {{date}} is replaced at run-time with a date. The format used to display
+#. # this date is specified in the string with ID 'expiry-date-format'.
+#: not-downloaded-attachment
+msgid "Attachment can be downloaded until {{date}}."
+msgstr "المرفق يمكن تحميلة حتى {{date}}"
+
+#: expired-attachment
+msgid "Sorry, the message expired on {{date}} and cannot be downloaded."
+msgstr "نأسف, الرسال منتهية الصلاحية من {{date}} و لا يمكن تحميلها."
+
+#: download-attachment
+msgid "Download"
+msgstr "نزِّل"
+
+#: downloading-attachment
+msgid "Downloading…"
+msgstr "جارِ التنزيل..."
+
+#: unnamed-attachment
+msgid "untitled"
+msgstr "بلا عنوان"
+
+#. # LOCALIZATION NOTE (files-too-large): the English translation does not need the
+#. # actual number of files. If your translation needs it, you can still add it
+#. # using the parameter {{ n }}.
+#: files-too-large
+msgctxt "files-too-large"
+msgid "{[ plural(n) ]}"
+msgstr "{[ plural(n) ]}"
+
+#: files-too-large[zero]
+msgctxt "files-too-large[zero]"
+msgid "The file you have selected is too large."
+msgstr "الملف الذي اخترته كبير جدا."
+
+#: files-too-large[one]
+msgctxt "files-too-large[one]"
+msgid "The file you have selected is too large."
+msgstr "الملف الذي اخترته كبير جدا."
+
+#: files-too-large[two]
+msgctxt "files-too-large[two]"
+msgid "The files you have selected are too large."
+msgstr "الملف الذي اخترته كبير جدا."
+
+#: files-too-large[few]
+msgctxt "files-too-large[few]"
+msgid "The files you have selected are too large."
+msgstr "الملف الذي اخترته كبير جدا."
+
+#: files-too-large[many]
+msgctxt "files-too-large[many]"
+msgid "The files you have selected are too large."
+msgstr "الملفات التي اخترتها كبيرة جدا."
+
+#: files-too-large[other]
+msgctxt "files-too-large[other]"
+msgid "The files you have selected are too large."
+msgstr "الملفات التي اخترتها كبيرة جدا."
+
+#: resize-image
+msgid "Resizing the attached image"
+msgstr "غيِّر حجم الصورة المرفقة"
+
+#: no-attachment-text
+msgid "There is a problem with the attached file and it cannot be downloaded."
+msgstr "هنالك مشكلة في الملف المرفق ولا يمكن تحميله"
+
+#. # Draft Saved
+#: message-draft-saved
+msgid "Message saved as draft"
+msgstr "تم حفظ الرسالة كمسودة"
+
+#. # some DSDS related localizations
+#: sim-name
+msgid "SIM{{id}}"
+msgstr "SIM{{id}}"
+
+#: dsds-notification-title-with-sim
+msgid "({{sim}}) {{sender}}"
+msgstr "({{sim}}) {{sender}}"
+
+#. # Date formats specific for SMS app
+#. # LOCALIZATION NOTE (expiry-date-format): this is a date format.
+#. # See http://pubs.opengroup.org/onlinepubs/007908799/xsh/strftime.html
+#. # %A is the full weekday name from shared/date/date.properties and it might
+#. # not be in the correct grammatical case. To work around this issue, you can
+#. # use a different format like "%m/%d/%Y".
+#: expiry-date-format
+msgid "%A, %b %e"
+msgstr "%A, %b %e"
+
+#~ msgid "Carrier unknown"
+#~ msgstr "موفر خدمة غير معروف"
+
+#~ msgid "{{numberType}} | {{numberDetail}}"
+#~ msgstr "{{numberType}} | {{numberDetail}}"
+
+#~ msgid "Ȁu20"
+#~ msgstr "Ȁu20"
+
+#~ msgid ",Ȁ"
+#~ msgstr ",Ȁ"
+
+#~ msgctxt "composeMessage.dataset.placeholder"
+#~ msgid "Message"
+#~ msgstr "رسالة"
+
+#~ msgid "I have sent you a file. It will be available until {{date}}"
+#~ msgstr "أرسلت لك ملف. سيكون متوفر حتى {{date}}"
+
+#~ msgid "Sorry, message cannot be downloaded as it expired on {{date}}"
+#~ msgstr "للأسف, لا يمكن تحميل الرسالة بسبب إنتهاء فترة صلاحيتها في {{date}}"
+
+#~ msgid "Service currently unavailable"
+#~ msgstr "الخدمة غير متوفر حاليا"
+
+#~ msgid "Message will automatically be sent once service is available."
+#~ msgstr "سيتم إرسال الرسائل تلقائيا بمجرد استعادة الخدمة."
+
+#~ msgctxt "fdnBlockedBody.innerHTML"
+#~ msgid "{[ plural(n) ]}"
+#~ msgstr "{[ plural(n) ]}"
+
+#~ msgid ""
+#~ "FDN is enabled and the following recipient is not in your FDN list:<br /"
+#~ ">{{ numbers }}"
+#~ msgstr "FDN مُفعّل والمُستقبل التالي غير موجود بقائمة FDN: <br />{{ numbers }}"
+
+#~ msgctxt "fdnBlockedBody.innerHTML[two]"
+#~ msgid ""
+#~ "FDN is enabled and the following recipients are not in your FDN list:<br /"
+#~ ">{{ numbers }}"
+#~ msgstr "FDN مُفعّل والمُستقبلون غير موجودين بقائمة FDN: <br />{{ numbers }}"
+
+#~ msgctxt "fdnBlockedBody.innerHTML[few]"
+#~ msgid ""
+#~ "FDN is enabled and the following recipients are not in your FDN list:<br /"
+#~ ">{{ numbers }}"
+#~ msgstr "FDN مُفعّل والمُستقبلون غير موجودين بقائمة FDN: <br />{{ numbers }}"
+
+#~ msgctxt "fdnBlockedBody.innerHTML[many]"
+#~ msgid ""
+#~ "FDN is enabled and the following recipients are not in your FDN list:<br /"
+#~ ">{{ numbers }}"
+#~ msgstr "FDN مُفعّل والمُستقبلون غير موجودين بقائمة FDN: <br />{{ numbers }}"
+
+#~ msgctxt "fdnBlockedBody.innerHTML[other]"
+#~ msgid ""
+#~ "FDN is enabled and the following recipients are not in your FDN list:<br /"
+#~ ">{{ numbers }}"
+#~ msgstr "FDN مُفعّل والمُستقبلون غير موجودين بقائمة FDN: <br />{{ numbers }}"
+
+#~ msgctxt "fdnBlockedBtnOk"
+#~ msgid "OK"
+#~ msgstr "موافق"
+
+#~ msgid "Edit messages"
+#~ msgstr "تعديل الرسائل"
+
+#, fuzzy
+#~ msgctxt "sendNoSimCardBtnOk"
+#~ msgid "OK"
+#~ msgstr "موافق"
+
+#~ msgid "To send a message, first disable airplane mode."
+#~ msgstr "لإرسال رسالة، أوقف وضع الطيران أولا."
+
+#~ msgctxt "sendAirplaneModeBtnOk"
+#~ msgid "OK"
+#~ msgstr "موافق"
+
+#~ msgid "image"
+#~ msgstr "صورة"
+
+#~ msgid "audio"
+#~ msgstr "صوتي"
+
+#~ msgid "video"
+#~ msgstr "فيديو"
+
+#~ msgctxt "composeMessage.placeholder"
+#~ msgid "Message"
+#~ msgstr "رسالة"
